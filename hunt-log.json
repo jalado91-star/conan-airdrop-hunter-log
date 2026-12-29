@@ -1,5 +1,5 @@
 {
-  "scanned_at": "2026-12-29 19:47 UTC",
+  "scanned_at": "2026-12-29 20:11 UTC",
   "leads": [
     {
       "name": "Zentra Finance quests",
@@ -62,12 +62,12 @@
       "risk": "RISKY",
       "flags": [],
       "metrics": {
-        "liquidity_usd": 94028,
-        "volume_h24": 53056,
-        "price_change_h24": 5.14,
-        "buys_h24": 19575,
-        "sells_h24": 6751,
-        "pair_age_hours": 525.3
+        "liquidity_usd": 94324,
+        "volume_h24": 51142,
+        "price_change_h24": -2.73,
+        "buys_h24": 19570,
+        "sells_h24": 6746,
+        "pair_age_hours": 525.7
       }
     },
     {
@@ -83,34 +83,33 @@
         "down -53% in 24h"
       ],
       "metrics": {
-        "liquidity_usd": 35344,
-        "volume_h24": 889391,
-        "price_change_h24": -52.83,
-        "buys_h24": 8010,
-        "sells_h24": 8370,
-        "pair_age_hours": 42.6
+        "liquidity_usd": 37262,
+        "volume_h24": 874065,
+        "price_change_h24": -53.21,
+        "buys_h24": 7962,
+        "sells_h24": 8300,
+        "pair_age_hours": 43.1
       }
     },
     {
-      "name": "$2027 \u2014 2027 (solana)",
-      "url": "https://dexscreener.com/solana/hmeju3j16cbx1d6sngfndgtv32as9typaxyvyhbqpump",
+      "name": "$OHLB \u2014 OpenHilbert (base)",
+      "url": "https://dexscreener.com/base/0xb4e63e6bb561754c8e8b4fc0704775fe4ed8fb42",
       "kind": "meme watch",
       "cost": "paid/risky",
-      "note": "2027 is not a date it's a mindset.\nThose who are stuck in the past talk about yesterday. Most people live for today. We think about tomorrow",
+      "note": "OpenHilbert (OHLB) is the native utility token of Hilbert, a quantum-enhanced AI platform that brings artificial intelligence, autonomous AI",
       "source": "dexscreener boosts",
-      "score": 30,
+      "score": 35,
       "risk": "HIGH RISK",
       "flags": [
-        "thin liquidity (<$25k)",
-        "down -84% in 24h"
+        "low 24h volume"
       ],
       "metrics": {
-        "liquidity_usd": 6046,
-        "volume_h24": 79999,
-        "price_change_h24": -84.14,
-        "buys_h24": 1023,
-        "sells_h24": 906,
-        "pair_age_hours": 3506.4
+        "liquidity_usd": 27562,
+        "volume_h24": 1098,
+        "price_change_h24": 0.01,
+        "buys_h24": 90,
+        "sells_h24": 85,
+        "pair_age_hours": 59.4
       }
     },
     {
@@ -120,41 +119,19 @@
       "cost": "paid/risky",
       "note": "The Pepe Killer",
       "source": "dexscreener boosts",
-      "score": 22,
-      "risk": "EXTREME RISK",
+      "score": 32,
+      "risk": "HIGH RISK",
       "flags": [
         "pair under 24h old",
-        "already +659% in 24h \u2014 chasing"
+        "already +747% in 24h \u2014 chasing"
       ],
       "metrics": {
-        "liquidity_usd": 31984,
-        "volume_h24": 479934,
-        "price_change_h24": 659,
-        "buys_h24": 3540,
-        "sells_h24": 3173,
-        "pair_age_hours": 5.3
-      }
-    },
-    {
-      "name": "$DEATH \u2014 Live Until Death (solana)",
-      "url": "https://dexscreener.com/solana/hnncgfwrfwki8j5ujwzxdcewr2guw9zwlz1waqe7pump",
-      "kind": "meme watch",
-      "cost": "paid/risky",
-      "note": "",
-      "source": "dexscreener boosts",
-      "score": 22,
-      "risk": "EXTREME RISK",
-      "flags": [
-        "thin liquidity (<$25k)",
-        "pair under 24h old"
-      ],
-      "metrics": {
-        "liquidity_usd": 6418,
-        "volume_h24": 75199,
-        "price_change_h24": -46.47,
-        "buys_h24": 1587,
-        "sells_h24": 1524,
-        "pair_age_hours": 2.4
+        "liquidity_usd": 33689,
+        "volume_h24": 508485,
+        "price_change_h24": 747,
+        "buys_h24": 3782,
+        "sells_h24": 3382,
+        "pair_age_hours": 5.7
       }
     },
     {
@@ -171,12 +148,12 @@
         "pair under 24h old"
       ],
       "metrics": {
-        "liquidity_usd": 13862,
-        "volume_h24": 130003,
-        "price_change_h24": 171,
-        "buys_h24": 1295,
-        "sells_h24": 1278,
-        "pair_age_hours": 1.1
+        "liquidity_usd": 15600,
+        "volume_h24": 131082,
+        "price_change_h24": 241,
+        "buys_h24": 1313,
+        "sells_h24": 1300,
+        "pair_age_hours": 1.5
       }
     },
     {
@@ -192,12 +169,12 @@
         "liquidity under $5k \u2014 one sell can nuke it"
       ],
       "metrics": {
-        "liquidity_usd": 3548,
-        "volume_h24": 18015,
-        "price_change_h24": -18.21,
-        "buys_h24": 634,
-        "sells_h24": 615,
-        "pair_age_hours": 61.6
+        "liquidity_usd": 3579,
+        "volume_h24": 18721,
+        "price_change_h24": -16.37,
+        "buys_h24": 644,
+        "sells_h24": 626,
+        "pair_age_hours": 62.0
       }
     },
     {
@@ -215,12 +192,35 @@
         "down -98% in 24h"
       ],
       "metrics": {
-        "liquidity_usd": 1436,
+        "liquidity_usd": 1439,
         "volume_h24": 1410466,
-        "price_change_h24": -98.38,
+        "price_change_h24": -98.37,
         "buys_h24": 97242,
-        "sells_h24": 66813,
-        "pair_age_hours": 16.1
+        "sells_h24": 66814,
+        "pair_age_hours": 16.5
+      }
+    },
+    {
+      "name": "$DEATH \u2014 Live Until Death (solana)",
+      "url": "https://dexscreener.com/solana/hnncgfwrfwki8j5ujwzxdcewr2guw9zwlz1waqe7pump",
+      "kind": "meme watch",
+      "cost": "paid/risky",
+      "note": "",
+      "source": "dexscreener boosts",
+      "score": 0,
+      "risk": "EXTREME RISK",
+      "flags": [
+        "liquidity under $5k \u2014 one sell can nuke it",
+        "pair under 24h old",
+        "down -69% in 24h"
+      ],
+      "metrics": {
+        "liquidity_usd": 4650,
+        "volume_h24": 78863,
+        "price_change_h24": -69.09,
+        "buys_h24": 1671,
+        "sells_h24": 1591,
+        "pair_age_hours": 2.8
       }
     }
   ]
