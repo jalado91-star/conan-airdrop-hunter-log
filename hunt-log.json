@@ -1,5 +1,5 @@
 {
-  "scanned_at": "2026-12-29 20:17 UTC",
+  "scanned_at": "2026-12-29 20:18 UTC",
   "leads": [
     {
       "name": "Zentra Finance quests",
@@ -198,7 +198,7 @@
         "price_change_h24": 324,
         "buys_h24": 1327,
         "sells_h24": 1303,
-        "pair_age_hours": 1.6
+        "pair_age_hours": 1.7
       }
     },
     {
