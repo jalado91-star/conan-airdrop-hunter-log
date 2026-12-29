@@ -1,5 +1,5 @@
 {
-  "scanned_at": "2026-12-29 19:38 UTC",
+  "scanned_at": "2026-12-29 19:44 UTC",
   "leads": [
     {
       "name": "Zentra Finance quests",
@@ -62,12 +62,12 @@
       "risk": "RISKY",
       "flags": [],
       "metrics": {
-        "liquidity_usd": 94337,
-        "volume_h24": 54273,
-        "price_change_h24": 9.87,
-        "buys_h24": 19571,
-        "sells_h24": 6752,
-        "pair_age_hours": 525.1
+        "liquidity_usd": 94019,
+        "volume_h24": 53044,
+        "price_change_h24": 5.12,
+        "buys_h24": 19576,
+        "sells_h24": 6751,
+        "pair_age_hours": 525.2
       }
     },
     {
@@ -80,15 +80,15 @@
       "score": 45,
       "risk": "RISKY",
       "flags": [
-        "down -55% in 24h"
+        "down -52% in 24h"
       ],
       "metrics": {
-        "liquidity_usd": 34555,
-        "volume_h24": 888704,
-        "price_change_h24": -54.93,
-        "buys_h24": 7986,
-        "sells_h24": 8382,
-        "pair_age_hours": 42.5
+        "liquidity_usd": 35389,
+        "volume_h24": 884912,
+        "price_change_h24": -52.44,
+        "buys_h24": 7984,
+        "sells_h24": 8355,
+        "pair_age_hours": 42.6
       }
     },
     {
@@ -102,15 +102,15 @@
       "risk": "HIGH RISK",
       "flags": [
         "thin liquidity (<$25k)",
-        "down -85% in 24h"
+        "down -84% in 24h"
       ],
       "metrics": {
-        "liquidity_usd": 6046,
-        "volume_h24": 80061,
-        "price_change_h24": -84.67,
-        "buys_h24": 1023,
-        "sells_h24": 908,
-        "pair_age_hours": 3506.3
+        "liquidity_usd": 6087,
+        "volume_h24": 79999,
+        "price_change_h24": -83.95,
+        "buys_h24": 1022,
+        "sells_h24": 905,
+        "pair_age_hours": 3506.4
       }
     },
     {
@@ -124,15 +124,15 @@
       "risk": "EXTREME RISK",
       "flags": [
         "pair under 24h old",
-        "already +609% in 24h \u2014 chasing"
+        "already +662% in 24h \u2014 chasing"
       ],
       "metrics": {
-        "liquidity_usd": 30909,
-        "volume_h24": 475327,
-        "price_change_h24": 609,
-        "buys_h24": 3508,
-        "sells_h24": 3138,
-        "pair_age_hours": 5.1
+        "liquidity_usd": 32048,
+        "volume_h24": 479437,
+        "price_change_h24": 662,
+        "buys_h24": 3536,
+        "sells_h24": 3168,
+        "pair_age_hours": 5.2
       }
     },
     {
@@ -149,12 +149,34 @@
         "pair under 24h old"
       ],
       "metrics": {
-        "liquidity_usd": 7204,
-        "volume_h24": 73674,
-        "price_change_h24": -34.53,
-        "buys_h24": 1570,
-        "sells_h24": 1505,
-        "pair_age_hours": 2.3
+        "liquidity_usd": 6192,
+        "volume_h24": 74349,
+        "price_change_h24": -49.56,
+        "buys_h24": 1576,
+        "sells_h24": 1517,
+        "pair_age_hours": 2.4
+      }
+    },
+    {
+      "name": "$2028 \u2014 2028 (solana)",
+      "url": "https://dexscreener.com/solana/9v8w3vdrwhxvqndbyfwanrucz5ogymz1t1kfhjsgpump",
+      "kind": "meme watch",
+      "cost": "paid/risky",
+      "note": "2028",
+      "source": "dexscreener boosts",
+      "score": 22,
+      "risk": "EXTREME RISK",
+      "flags": [
+        "thin liquidity (<$25k)",
+        "pair under 24h old"
+      ],
+      "metrics": {
+        "liquidity_usd": 14538,
+        "volume_h24": 129501,
+        "price_change_h24": 188,
+        "buys_h24": 1286,
+        "sells_h24": 1271,
+        "pair_age_hours": 1.1
       }
     },
     {
@@ -175,7 +197,7 @@
         "price_change_h24": -18.21,
         "buys_h24": 634,
         "sells_h24": 615,
-        "pair_age_hours": 61.5
+        "pair_age_hours": 61.6
       }
     },
     {
@@ -198,30 +220,7 @@
         "price_change_h24": -98.38,
         "buys_h24": 97242,
         "sells_h24": 66813,
-        "pair_age_hours": 15.9
-      }
-    },
-    {
-      "name": "$2028 \u2014 2028 (solana)",
-      "url": "https://dexscreener.com/solana/9v8w3vdrwhxvqndbyfwanrucz5ogymz1t1kfhjsgpump",
-      "kind": "meme watch",
-      "cost": "paid/risky",
-      "note": "2028",
-      "source": "dexscreener boosts",
-      "score": 0,
-      "risk": "EXTREME RISK",
-      "flags": [
-        "thin liquidity (<$25k)",
-        "pair under 1h old",
-        "already +324% in 24h \u2014 chasing"
-      ],
-      "metrics": {
-        "liquidity_usd": 17758,
-        "volume_h24": 128641,
-        "price_change_h24": 324,
-        "buys_h24": 1265,
-        "sells_h24": 1256,
-        "pair_age_hours": 1.0
+        "pair_age_hours": 16.0
       }
     }
   ]
