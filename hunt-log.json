@@ -62,12 +62,12 @@
       "risk": "RISKY",
       "flags": [],
       "metrics": {
-        "liquidity_usd": 36669,
-        "volume_h24": 888027,
-        "price_change_h24": -47.76,
-        "buys_h24": 7995,
-        "sells_h24": 8376,
-        "pair_age_hours": 42.4
+        "liquidity_usd": 35904,
+        "volume_h24": 889003,
+        "price_change_h24": -48.91,
+        "buys_h24": 7994,
+        "sells_h24": 8382,
+        "pair_age_hours": 42.5
       }
     },
     {
@@ -81,11 +81,11 @@
       "risk": "RISKY",
       "flags": [],
       "metrics": {
-        "liquidity_usd": 94124,
+        "liquidity_usd": 94158,
         "volume_h24": 55238,
-        "price_change_h24": 4.36,
-        "buys_h24": 19567,
-        "sells_h24": 6753,
+        "price_change_h24": 4.4,
+        "buys_h24": 19569,
+        "sells_h24": 6751,
         "pair_age_hours": 525.1
       }
     },
@@ -122,14 +122,14 @@
       "risk": "EXTREME RISK",
       "flags": [
         "pair under 24h old",
-        "already +654% in 24h \u2014 chasing"
+        "already +640% in 24h \u2014 chasing"
       ],
       "metrics": {
-        "liquidity_usd": 31884,
-        "volume_h24": 473943,
-        "price_change_h24": 654,
-        "buys_h24": 3489,
-        "sells_h24": 3123,
+        "liquidity_usd": 31573,
+        "volume_h24": 474156,
+        "price_change_h24": 640,
+        "buys_h24": 3490,
+        "sells_h24": 3126,
         "pair_age_hours": 5.1
       }
     },
@@ -147,11 +147,11 @@
         "pair under 24h old"
       ],
       "metrics": {
-        "liquidity_usd": 7306,
-        "volume_h24": 73635,
-        "price_change_h24": -32.9,
+        "liquidity_usd": 7204,
+        "volume_h24": 73674,
+        "price_change_h24": -34.53,
         "buys_h24": 1570,
-        "sells_h24": 1503,
+        "sells_h24": 1505,
         "pair_age_hours": 2.2
       }
     },
@@ -211,14 +211,14 @@
       "flags": [
         "thin liquidity (<$25k)",
         "pair under 1h old",
-        "already +414% in 24h \u2014 chasing"
+        "already +389% in 24h \u2014 chasing"
       ],
       "metrics": {
-        "liquidity_usd": 20471,
-        "volume_h24": 128004,
-        "price_change_h24": 414,
-        "buys_h24": 1255,
-        "sells_h24": 1245,
+        "liquidity_usd": 19800,
+        "volume_h24": 128222,
+        "price_change_h24": 389,
+        "buys_h24": 1260,
+        "sells_h24": 1247,
         "pair_age_hours": 0.9
       }
     }
