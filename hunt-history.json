@@ -558,5 +558,75 @@
         "risk": "EXTREME RISK"
       }
     ]
+  },
+  {
+    "scanned_at": "2026-12-29 19:36 UTC",
+    "leads": [
+      {
+        "name": "Zentra Finance quests",
+        "score": 80,
+        "risk": "FREE"
+      },
+      {
+        "name": "Polyester testnet",
+        "score": 80,
+        "risk": "FREE"
+      },
+      {
+        "name": "Bullgem mining",
+        "score": 80,
+        "risk": "FREE"
+      },
+      {
+        "name": "Wide Worlds campaigns",
+        "score": 80,
+        "risk": "FREE"
+      },
+      {
+        "name": "RollerCoin free events",
+        "score": 80,
+        "risk": "FREE"
+      },
+      {
+        "name": "$PCT \u2014 PCT (solana)",
+        "score": 55,
+        "risk": "RISKY"
+      },
+      {
+        "name": "$ZOGE \u2014 ZOGE (solana)",
+        "score": 45,
+        "risk": "RISKY"
+      },
+      {
+        "name": "$2027 \u2014 2027 (solana)",
+        "score": 30,
+        "risk": "HIGH RISK"
+      },
+      {
+        "name": "$WOFL \u2014 WOFL (solana)",
+        "score": 22,
+        "risk": "EXTREME RISK"
+      },
+      {
+        "name": "$DEATH \u2014 Live Until Death (solana)",
+        "score": 22,
+        "risk": "EXTREME RISK"
+      },
+      {
+        "name": "$UNION DUES \u2014 401Crypto (solana)",
+        "score": 15,
+        "risk": "EXTREME RISK"
+      },
+      {
+        "name": "$SI \u2014 Synthetic Intelligence (solana)",
+        "score": 7,
+        "risk": "EXTREME RISK"
+      },
+      {
+        "name": "$2028 \u2014 2028 (solana)",
+        "score": 0,
+        "risk": "EXTREME RISK"
+      }
+    ]
   }
 ]
