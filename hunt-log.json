@@ -1,5 +1,5 @@
 {
-  "scanned_at": "2026-12-29 19:36 UTC",
+  "scanned_at": "2026-12-29 19:38 UTC",
   "leads": [
     {
       "name": "Zentra Finance quests",
@@ -52,25 +52,6 @@
       "risk": "FREE"
     },
     {
-      "name": "$PCT \u2014 PCT (solana)",
-      "url": "https://dexscreener.com/solana/5kaxfquep7ldeueg5emg2ewfyd6pabch2prq3vctpump",
-      "kind": "meme watch",
-      "cost": "paid/risky",
-      "note": "Perceptron, the Solar System's first crypto-native NeoCloud and Agent Cloud for local, distributed and decentralized AI.\n\nYou will have loca",
-      "source": "dexscreener boosts",
-      "score": 55,
-      "risk": "RISKY",
-      "flags": [],
-      "metrics": {
-        "liquidity_usd": 35904,
-        "volume_h24": 889003,
-        "price_change_h24": -48.91,
-        "buys_h24": 7994,
-        "sells_h24": 8382,
-        "pair_age_hours": 42.5
-      }
-    },
-    {
       "name": "$ZOGE \u2014 ZOGE (solana)",
       "url": "https://dexscreener.com/solana/61zexsqwkqdbsbdjkpyya4ufhgvctdctazz34iyuf4a4",
       "kind": "meme watch",
@@ -81,12 +62,33 @@
       "risk": "RISKY",
       "flags": [],
       "metrics": {
-        "liquidity_usd": 94158,
-        "volume_h24": 55238,
-        "price_change_h24": 4.4,
-        "buys_h24": 19569,
-        "sells_h24": 6751,
+        "liquidity_usd": 94336,
+        "volume_h24": 55350,
+        "price_change_h24": 4.71,
+        "buys_h24": 19577,
+        "sells_h24": 6754,
         "pair_age_hours": 525.1
+      }
+    },
+    {
+      "name": "$PCT \u2014 PCT (solana)",
+      "url": "https://dexscreener.com/solana/5kaxfquep7ldeueg5emg2ewfyd6pabch2prq3vctpump",
+      "kind": "meme watch",
+      "cost": "paid/risky",
+      "note": "Perceptron, the Solar System's first crypto-native NeoCloud and Agent Cloud for local, distributed and decentralized AI.\n\nYou will have loca",
+      "source": "dexscreener boosts",
+      "score": 45,
+      "risk": "RISKY",
+      "flags": [
+        "down -54% in 24h"
+      ],
+      "metrics": {
+        "liquidity_usd": 34957,
+        "volume_h24": 888568,
+        "price_change_h24": -53.89,
+        "buys_h24": 7986,
+        "sells_h24": 8377,
+        "pair_age_hours": 42.5
       }
     },
     {
@@ -100,15 +102,15 @@
       "risk": "HIGH RISK",
       "flags": [
         "thin liquidity (<$25k)",
-        "down -84% in 24h"
+        "down -85% in 24h"
       ],
       "metrics": {
-        "liquidity_usd": 6096,
+        "liquidity_usd": 6046,
         "volume_h24": 80061,
-        "price_change_h24": -84.08,
+        "price_change_h24": -84.67,
         "buys_h24": 1023,
         "sells_h24": 908,
-        "pair_age_hours": 3506.2
+        "pair_age_hours": 3506.3
       }
     },
     {
@@ -122,14 +124,14 @@
       "risk": "EXTREME RISK",
       "flags": [
         "pair under 24h old",
-        "already +640% in 24h \u2014 chasing"
+        "already +602% in 24h \u2014 chasing"
       ],
       "metrics": {
-        "liquidity_usd": 31573,
-        "volume_h24": 474156,
-        "price_change_h24": 640,
-        "buys_h24": 3490,
-        "sells_h24": 3126,
+        "liquidity_usd": 30773,
+        "volume_h24": 475251,
+        "price_change_h24": 602,
+        "buys_h24": 3504,
+        "sells_h24": 3135,
         "pair_age_hours": 5.1
       }
     },
@@ -152,7 +154,7 @@
         "price_change_h24": -34.53,
         "buys_h24": 1570,
         "sells_h24": 1505,
-        "pair_age_hours": 2.2
+        "pair_age_hours": 2.3
       }
     },
     {
@@ -173,7 +175,7 @@
         "price_change_h24": -18.21,
         "buys_h24": 634,
         "sells_h24": 615,
-        "pair_age_hours": 61.4
+        "pair_age_hours": 61.5
       }
     },
     {
@@ -211,14 +213,14 @@
       "flags": [
         "thin liquidity (<$25k)",
         "pair under 1h old",
-        "already +389% in 24h \u2014 chasing"
+        "already +345% in 24h \u2014 chasing"
       ],
       "metrics": {
-        "liquidity_usd": 19800,
-        "volume_h24": 128222,
-        "price_change_h24": 389,
-        "buys_h24": 1260,
-        "sells_h24": 1247,
+        "liquidity_usd": 18071,
+        "volume_h24": 128448,
+        "price_change_h24": 345,
+        "buys_h24": 1264,
+        "sells_h24": 1255,
         "pair_age_hours": 1.0
       }
     }
