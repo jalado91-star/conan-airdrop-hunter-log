@@ -1,5 +1,5 @@
 {
-  "scanned_at": "2026-12-29 19:13 UTC",
+  "scanned_at": "2026-12-29 19:16 UTC",
   "leads": [
     {
       "name": "Zentra Finance quests",
@@ -8,7 +8,8 @@
       "cost": "free",
       "note": "Season 1 XP converts to $ZNT at season end (rate not final). Beta wallet, no deposit.",
       "source": "curated",
-      "score": 80
+      "score": 80,
+      "risk": "FREE"
     },
     {
       "name": "Polyester testnet",
@@ -17,7 +18,8 @@
       "cost": "free",
       "note": "Paper assets only, daily claim. No token/airdrop officially announced.",
       "source": "curated",
-      "score": 80
+      "score": 80,
+      "risk": "FREE"
     },
     {
       "name": "Bullgem mining",
@@ -26,7 +28,8 @@
       "cost": "free",
       "note": "GEMS/XP mining, conversion unconfirmed. Never deposit.",
       "source": "curated",
-      "score": 80
+      "score": 80,
+      "risk": "FREE"
     },
     {
       "name": "Wide Worlds campaigns",
@@ -35,7 +38,8 @@
       "cost": "free",
       "note": "Post official clips, paid by views. Review ~48h.",
       "source": "curated",
-      "score": 80
+      "score": 80,
+      "risk": "FREE"
     },
     {
       "name": "RollerCoin free events",
@@ -44,79 +48,181 @@
       "cost": "free",
       "note": "Daily bonus + free mini-games only.",
       "source": "curated",
-      "score": 80
+      "score": 80,
+      "risk": "FREE"
     },
     {
-      "name": "Trending token CFdRm7hZ\u2026 (solana)",
-      "url": "https://dexscreener.com/solana/cfdrm7hz3acjfnn7goz5mlx6hmafwgyzrur4hgjcpump",
-      "kind": "meme watch",
-      "cost": "paid/risky",
-      "note": "congress said call it synthetic intelligence. i said put it on the chart. no rights, no office, all candles",
-      "source": "dexscreener boosts",
-      "score": 25
-    },
-    {
-      "name": "Trending token 61ZExsqw\u2026 (solana)",
+      "name": "$ZOGE \u2014 ZOGE (solana)",
       "url": "https://dexscreener.com/solana/61zexsqwkqdbsbdjkpyya4ufhgvctdctazz34iyuf4a4",
       "kind": "meme watch",
       "cost": "paid/risky",
       "note": "$Doge went public. $Zoge went private.\nHold $Zoge. Earn $Zec.",
       "source": "dexscreener boosts",
-      "score": 25
+      "score": 45,
+      "risk": "RISKY",
+      "flags": [],
+      "metrics": {
+        "liquidity_usd": 95633,
+        "volume_h24": 54746,
+        "price_change_h24": 7.75,
+        "buys_h24": 19568,
+        "sells_h24": 6745,
+        "pair_age_hours": 524.8
+      }
     },
     {
-      "name": "Trending token 5kaXfQUe\u2026 (solana)",
+      "name": "$PCT \u2014 PCT (solana)",
       "url": "https://dexscreener.com/solana/5kaxfquep7ldeueg5emg2ewfyd6pabch2prq3vctpump",
       "kind": "meme watch",
       "cost": "paid/risky",
       "note": "Perceptron, the Solar System's first crypto-native NeoCloud and Agent Cloud for local, distributed and decentralized AI.\n\nYou will have loca",
       "source": "dexscreener boosts",
-      "score": 25
+      "score": 45,
+      "risk": "RISKY",
+      "flags": [
+        "down -53% in 24h"
+      ],
+      "metrics": {
+        "liquidity_usd": 34462,
+        "volume_h24": 884956,
+        "price_change_h24": -53.31,
+        "buys_h24": 7933,
+        "sells_h24": 8332,
+        "pair_age_hours": 42.1
+      }
     },
     {
-      "name": "Trending token EhxwYnkg\u2026 (solana)",
-      "url": "https://dexscreener.com/solana/ehxwynkgfb5ajcu7xer9tojk9tk8pgksszpa96ugifhx",
-      "kind": "meme watch",
-      "cost": "paid/risky",
-      "note": "The Pepe Killer",
-      "source": "dexscreener boosts",
-      "score": 25
-    },
-    {
-      "name": "Trending token HNNCGfwR\u2026 (solana)",
-      "url": "https://dexscreener.com/solana/hnncgfwrfwki8j5ujwzxdcewr2guw9zwlz1waqe7pump",
-      "kind": "meme watch",
-      "cost": "paid/risky",
-      "note": "",
-      "source": "dexscreener boosts",
-      "score": 25
-    },
-    {
-      "name": "Trending token 9V8w3VDR\u2026 (solana)",
-      "url": "https://dexscreener.com/solana/9v8w3vdrwhxvqndbyfwanrucz5ogymz1t1kfhjsgpump",
-      "kind": "meme watch",
-      "cost": "paid/risky",
-      "note": "2028",
-      "source": "dexscreener boosts",
-      "score": 25
-    },
-    {
-      "name": "Trending token MPfRCfwS\u2026 (solana)",
-      "url": "https://dexscreener.com/solana/mpfrcfwsjnd7lsrncdezjmfwafbbdcioperf1taxmbp",
-      "kind": "meme watch",
-      "cost": "paid/risky",
-      "note": "The real Midwest Token for the working people.\nStarted with Indiana Auto and merged to INDIANA MICH UNION DUES.\nWe have workers all over the",
-      "source": "dexscreener boosts",
-      "score": 25
-    },
-    {
-      "name": "Trending token Hmeju3J1\u2026 (solana)",
+      "name": "$2027 \u2014 2027 (solana)",
       "url": "https://dexscreener.com/solana/hmeju3j16cbx1d6sngfndgtv32as9typaxyvyhbqpump",
       "kind": "meme watch",
       "cost": "paid/risky",
       "note": "2027 is not a date it's a mindset.\nThose who are stuck in the past talk about yesterday. Most people live for today. We think about tomorrow",
       "source": "dexscreener boosts",
-      "score": 25
+      "score": 30,
+      "risk": "HIGH RISK",
+      "flags": [
+        "thin liquidity (<$25k)",
+        "down -84% in 24h"
+      ],
+      "metrics": {
+        "liquidity_usd": 6204,
+        "volume_h24": 80038,
+        "price_change_h24": -83.95,
+        "buys_h24": 1025,
+        "sells_h24": 910,
+        "pair_age_hours": 3505.9
+      }
+    },
+    {
+      "name": "$WOFL \u2014 WOFL (solana)",
+      "url": "https://dexscreener.com/solana/ehxwynkgfb5ajcu7xer9tojk9tk8pgksszpa96ugifhx",
+      "kind": "meme watch",
+      "cost": "paid/risky",
+      "note": "The Pepe Killer",
+      "source": "dexscreener boosts",
+      "score": 22,
+      "risk": "EXTREME RISK",
+      "flags": [
+        "pair under 24h old",
+        "already +655% in 24h \u2014 chasing"
+      ],
+      "metrics": {
+        "liquidity_usd": 32057,
+        "volume_h24": 463759,
+        "price_change_h24": 655,
+        "buys_h24": 3410,
+        "sells_h24": 3054,
+        "pair_age_hours": 4.8
+      }
+    },
+    {
+      "name": "$UNION DUES \u2014 401Crypto (solana)",
+      "url": "https://dexscreener.com/solana/mpfrcfwsjnd7lsrncdezjmfwafbbdcioperf1taxmbp",
+      "kind": "meme watch",
+      "cost": "paid/risky",
+      "note": "The real Midwest Token for the working people.\nStarted with Indiana Auto and merged to INDIANA MICH UNION DUES.\nWe have workers all over the",
+      "source": "dexscreener boosts",
+      "score": 15,
+      "risk": "EXTREME RISK",
+      "flags": [
+        "liquidity under $5k \u2014 one sell can nuke it"
+      ],
+      "metrics": {
+        "liquidity_usd": 3548,
+        "volume_h24": 18015,
+        "price_change_h24": -18.21,
+        "buys_h24": 634,
+        "sells_h24": 615,
+        "pair_age_hours": 61.1
+      }
+    },
+    {
+      "name": "$DEATH \u2014 Live Until Death (solana)",
+      "url": "https://dexscreener.com/solana/hnncgfwrfwki8j5ujwzxdcewr2guw9zwlz1waqe7pump",
+      "kind": "meme watch",
+      "cost": "paid/risky",
+      "note": "",
+      "source": "dexscreener boosts",
+      "score": 12,
+      "risk": "EXTREME RISK",
+      "flags": [
+        "thin liquidity (<$25k)",
+        "pair under 24h old",
+        "down -53% in 24h"
+      ],
+      "metrics": {
+        "liquidity_usd": 5977,
+        "volume_h24": 70720,
+        "price_change_h24": -52.71,
+        "buys_h24": 1531,
+        "sells_h24": 1476,
+        "pair_age_hours": 1.9
+      }
+    },
+    {
+      "name": "$2028 \u2014 2028 (solana)",
+      "url": "https://dexscreener.com/solana/9v8w3vdrwhxvqndbyfwanrucz5ogymz1t1kfhjsgpump",
+      "kind": "meme watch",
+      "cost": "paid/risky",
+      "note": "2028",
+      "source": "dexscreener boosts",
+      "score": 10,
+      "risk": "EXTREME RISK",
+      "flags": [
+        "thin liquidity (<$25k)",
+        "pair under 1h old"
+      ],
+      "metrics": {
+        "liquidity_usd": 15748,
+        "volume_h24": 117354,
+        "price_change_h24": 275,
+        "buys_h24": 1149,
+        "sells_h24": 1148,
+        "pair_age_hours": 0.6
+      }
+    },
+    {
+      "name": "$SI \u2014 Synthetic Intelligence (solana)",
+      "url": "https://dexscreener.com/solana/cfdrm7hz3acjfnn7goz5mlx6hmafwgyzrur4hgjcpump",
+      "kind": "meme watch",
+      "cost": "paid/risky",
+      "note": "congress said call it synthetic intelligence. i said put it on the chart. no rights, no office, all candles",
+      "source": "dexscreener boosts",
+      "score": 7,
+      "risk": "EXTREME RISK",
+      "flags": [
+        "liquidity under $5k \u2014 one sell can nuke it",
+        "pair under 24h old",
+        "down -98% in 24h"
+      ],
+      "metrics": {
+        "liquidity_usd": 1436,
+        "volume_h24": 1410466,
+        "price_change_h24": -98.38,
+        "buys_h24": 97242,
+        "sells_h24": 66813,
+        "pair_age_hours": 15.6
+      }
     }
   ]
 }
