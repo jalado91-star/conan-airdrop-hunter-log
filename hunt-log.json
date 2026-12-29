@@ -1,0 +1,122 @@
+{
+  "scanned_at": "2026-12-29 18:58 UTC",
+  "leads": [
+    {
+      "name": "Zentra Finance quests",
+      "url": "https://app.zentraone.xyz/quests",
+      "kind": "quest XP",
+      "cost": "free",
+      "note": "Season 1 XP converts to $ZNT at season end (rate not final). Beta wallet, no deposit.",
+      "source": "curated",
+      "score": 80
+    },
+    {
+      "name": "Polyester testnet",
+      "url": "https://testnet.polyester.com",
+      "kind": "testnet trading",
+      "cost": "free",
+      "note": "Paper assets only, daily claim. No token/airdrop officially announced.",
+      "source": "curated",
+      "score": 80
+    },
+    {
+      "name": "Bullgem mining",
+      "url": "https://gem.bullshot.io/",
+      "kind": "free mining game",
+      "cost": "free",
+      "note": "GEMS/XP mining, conversion unconfirmed. Never deposit.",
+      "source": "curated",
+      "score": 80
+    },
+    {
+      "name": "Wide Worlds campaigns",
+      "url": "https://wideworlds.com",
+      "kind": "creator campaign",
+      "cost": "free",
+      "note": "Post official clips, paid by views. Review ~48h.",
+      "source": "curated",
+      "score": 80
+    },
+    {
+      "name": "RollerCoin free events",
+      "url": "https://rollercoin.com",
+      "kind": "free game event",
+      "cost": "free",
+      "note": "Daily bonus + free mini-games only.",
+      "source": "curated",
+      "score": 80
+    },
+    {
+      "name": "Trending token CFdRm7hZ\u2026 (solana)",
+      "url": "https://dexscreener.com/solana/cfdrm7hz3acjfnn7goz5mlx6hmafwgyzrur4hgjcpump",
+      "kind": "meme watch",
+      "cost": "paid/risky",
+      "note": "congress said call it synthetic intelligence. i said put it on the chart. no rights, no office, all candles",
+      "source": "dexscreener boosts",
+      "score": 25
+    },
+    {
+      "name": "Trending token 61ZExsqw\u2026 (solana)",
+      "url": "https://dexscreener.com/solana/61zexsqwkqdbsbdjkpyya4ufhgvctdctazz34iyuf4a4",
+      "kind": "meme watch",
+      "cost": "paid/risky",
+      "note": "$Doge went public. $Zoge went private.\nHold $Zoge. Earn $Zec.",
+      "source": "dexscreener boosts",
+      "score": 25
+    },
+    {
+      "name": "Trending token 5kaXfQUe\u2026 (solana)",
+      "url": "https://dexscreener.com/solana/5kaxfquep7ldeueg5emg2ewfyd6pabch2prq3vctpump",
+      "kind": "meme watch",
+      "cost": "paid/risky",
+      "note": "Perceptron, the Solar System's first crypto-native NeoCloud and Agent Cloud for local, distributed and decentralized AI.\n\nYou will have loca",
+      "source": "dexscreener boosts",
+      "score": 25
+    },
+    {
+      "name": "Trending token EhxwYnkg\u2026 (solana)",
+      "url": "https://dexscreener.com/solana/ehxwynkgfb5ajcu7xer9tojk9tk8pgksszpa96ugifhx",
+      "kind": "meme watch",
+      "cost": "paid/risky",
+      "note": "The Pepe Killer",
+      "source": "dexscreener boosts",
+      "score": 25
+    },
+    {
+      "name": "Trending token HNNCGfwR\u2026 (solana)",
+      "url": "https://dexscreener.com/solana/hnncgfwrfwki8j5ujwzxdcewr2guw9zwlz1waqe7pump",
+      "kind": "meme watch",
+      "cost": "paid/risky",
+      "note": "",
+      "source": "dexscreener boosts",
+      "score": 25
+    },
+    {
+      "name": "Trending token 9V8w3VDR\u2026 (solana)",
+      "url": "https://dexscreener.com/solana/9v8w3vdrwhxvqndbyfwanrucz5ogymz1t1kfhjsgpump",
+      "kind": "meme watch",
+      "cost": "paid/risky",
+      "note": "2028",
+      "source": "dexscreener boosts",
+      "score": 25
+    },
+    {
+      "name": "Trending token MPfRCfwS\u2026 (solana)",
+      "url": "https://dexscreener.com/solana/mpfrcfwsjnd7lsrncdezjmfwafbbdcioperf1taxmbp",
+      "kind": "meme watch",
+      "cost": "paid/risky",
+      "note": "The real Midwest Token for the working people.\nStarted with Indiana Auto and merged to INDIANA MICH UNION DUES.\nWe have workers all over the",
+      "source": "dexscreener boosts",
+      "score": 25
+    },
+    {
+      "name": "Trending token Hmeju3J1\u2026 (solana)",
+      "url": "https://dexscreener.com/solana/hmeju3j16cbx1d6sngfndgtv32as9typaxyvyhbqpump",
+      "kind": "meme watch",
+      "cost": "paid/risky",
+      "note": "2027 is not a date it's a mindset.\nThose who are stuck in the past talk about yesterday. Most people live for today. We think about tomorrow",
+      "source": "dexscreener boosts",
+      "score": 25
+    }
+  ]
+}
