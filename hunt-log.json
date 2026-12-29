@@ -52,6 +52,25 @@
       "risk": "FREE"
     },
     {
+      "name": "$PCT \u2014 PCT (solana)",
+      "url": "https://dexscreener.com/solana/5kaxfquep7ldeueg5emg2ewfyd6pabch2prq3vctpump",
+      "kind": "meme watch",
+      "cost": "paid/risky",
+      "note": "Perceptron, the Solar System's first crypto-native NeoCloud and Agent Cloud for local, distributed and decentralized AI.\n\nYou will have loca",
+      "source": "dexscreener boosts",
+      "score": 55,
+      "risk": "RISKY",
+      "flags": [],
+      "metrics": {
+        "liquidity_usd": 35669,
+        "volume_h24": 886252,
+        "price_change_h24": -48.28,
+        "buys_h24": 7952,
+        "sells_h24": 8338,
+        "pair_age_hours": 42.2
+      }
+    },
+    {
       "name": "$ZOGE \u2014 ZOGE (solana)",
       "url": "https://dexscreener.com/solana/61zexsqwkqdbsbdjkpyya4ufhgvctdctazz34iyuf4a4",
       "kind": "meme watch",
@@ -62,33 +81,12 @@
       "risk": "RISKY",
       "flags": [],
       "metrics": {
-        "liquidity_usd": 95633,
-        "volume_h24": 54746,
-        "price_change_h24": 7.75,
-        "buys_h24": 19568,
-        "sells_h24": 6745,
+        "liquidity_usd": 95730,
+        "volume_h24": 54779,
+        "price_change_h24": 7.57,
+        "buys_h24": 19561,
+        "sells_h24": 6743,
         "pair_age_hours": 524.8
-      }
-    },
-    {
-      "name": "$PCT \u2014 PCT (solana)",
-      "url": "https://dexscreener.com/solana/5kaxfquep7ldeueg5emg2ewfyd6pabch2prq3vctpump",
-      "kind": "meme watch",
-      "cost": "paid/risky",
-      "note": "Perceptron, the Solar System's first crypto-native NeoCloud and Agent Cloud for local, distributed and decentralized AI.\n\nYou will have loca",
-      "source": "dexscreener boosts",
-      "score": 45,
-      "risk": "RISKY",
-      "flags": [
-        "down -53% in 24h"
-      ],
-      "metrics": {
-        "liquidity_usd": 34462,
-        "volume_h24": 884956,
-        "price_change_h24": -53.31,
-        "buys_h24": 7933,
-        "sells_h24": 8332,
-        "pair_age_hours": 42.1
       }
     },
     {
@@ -124,14 +122,14 @@
       "risk": "EXTREME RISK",
       "flags": [
         "pair under 24h old",
-        "already +655% in 24h \u2014 chasing"
+        "already +654% in 24h \u2014 chasing"
       ],
       "metrics": {
-        "liquidity_usd": 32057,
-        "volume_h24": 463759,
-        "price_change_h24": 655,
-        "buys_h24": 3410,
-        "sells_h24": 3054,
+        "liquidity_usd": 32049,
+        "volume_h24": 463768,
+        "price_change_h24": 654,
+        "buys_h24": 3411,
+        "sells_h24": 3055,
         "pair_age_hours": 4.8
       }
     },
@@ -171,34 +169,12 @@
         "down -53% in 24h"
       ],
       "metrics": {
-        "liquidity_usd": 5977,
-        "volume_h24": 70720,
-        "price_change_h24": -52.71,
+        "liquidity_usd": 5931,
+        "volume_h24": 70721,
+        "price_change_h24": -53.31,
         "buys_h24": 1531,
-        "sells_h24": 1476,
+        "sells_h24": 1477,
         "pair_age_hours": 1.9
-      }
-    },
-    {
-      "name": "$2028 \u2014 2028 (solana)",
-      "url": "https://dexscreener.com/solana/9v8w3vdrwhxvqndbyfwanrucz5ogymz1t1kfhjsgpump",
-      "kind": "meme watch",
-      "cost": "paid/risky",
-      "note": "2028",
-      "source": "dexscreener boosts",
-      "score": 10,
-      "risk": "EXTREME RISK",
-      "flags": [
-        "thin liquidity (<$25k)",
-        "pair under 1h old"
-      ],
-      "metrics": {
-        "liquidity_usd": 15748,
-        "volume_h24": 117354,
-        "price_change_h24": 275,
-        "buys_h24": 1149,
-        "sells_h24": 1148,
-        "pair_age_hours": 0.6
       }
     },
     {
@@ -222,6 +198,29 @@
         "buys_h24": 97242,
         "sells_h24": 66813,
         "pair_age_hours": 15.6
+      }
+    },
+    {
+      "name": "$2028 \u2014 2028 (solana)",
+      "url": "https://dexscreener.com/solana/9v8w3vdrwhxvqndbyfwanrucz5ogymz1t1kfhjsgpump",
+      "kind": "meme watch",
+      "cost": "paid/risky",
+      "note": "2028",
+      "source": "dexscreener boosts",
+      "score": 0,
+      "risk": "EXTREME RISK",
+      "flags": [
+        "thin liquidity (<$25k)",
+        "pair under 1h old",
+        "already +530% in 24h \u2014 chasing"
+      ],
+      "metrics": {
+        "liquidity_usd": 20379,
+        "volume_h24": 119297,
+        "price_change_h24": 530,
+        "buys_h24": 1154,
+        "sells_h24": 1158,
+        "pair_age_hours": 0.6
       }
     }
   ]
