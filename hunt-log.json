@@ -1,5 +1,5 @@
 {
-  "scanned_at": "2026-12-29 20:18 UTC",
+  "scanned_at": "2026-12-29 21:52 UTC",
   "leads": [
     {
       "name": "Zentra Finance quests",
@@ -52,67 +52,6 @@
       "risk": "FREE"
     },
     {
-      "name": "$ZOGE \u2014 ZOGE (solana)",
-      "url": "https://dexscreener.com/solana/61zexsqwkqdbsbdjkpyya4ufhgvctdctazz34iyuf4a4",
-      "kind": "meme watch",
-      "cost": "paid/risky",
-      "note": "$Doge went public. $Zoge went private.\nHold $Zoge. Earn $Zec.",
-      "source": "dexscreener boosts",
-      "score": 45,
-      "risk": "RISKY",
-      "flags": [],
-      "metrics": {
-        "liquidity_usd": 95032,
-        "volume_h24": 50765,
-        "price_change_h24": -0.63,
-        "buys_h24": 19568,
-        "sells_h24": 6743,
-        "pair_age_hours": 525.8
-      }
-    },
-    {
-      "name": "$PCT \u2014 PCT (solana)",
-      "url": "https://dexscreener.com/solana/5kaxfquep7ldeueg5emg2ewfyd6pabch2prq3vctpump",
-      "kind": "meme watch",
-      "cost": "paid/risky",
-      "note": "Perceptron, the Solar System's first crypto-native NeoCloud and Agent Cloud for local, distributed and decentralized AI.\n\nYou will have loca",
-      "source": "dexscreener boosts",
-      "score": 45,
-      "risk": "RISKY",
-      "flags": [
-        "down -56% in 24h"
-      ],
-      "metrics": {
-        "liquidity_usd": 36420,
-        "volume_h24": 864942,
-        "price_change_h24": -55.88,
-        "buys_h24": 7907,
-        "sells_h24": 8230,
-        "pair_age_hours": 43.2
-      }
-    },
-    {
-      "name": "$OHLB \u2014 OpenHilbert (base)",
-      "url": "https://dexscreener.com/base/0xb4e63e6bb561754c8e8b4fc0704775fe4ed8fb42",
-      "kind": "meme watch",
-      "cost": "paid/risky",
-      "note": "OpenHilbert (OHLB) is the native utility token of Hilbert, a quantum-enhanced AI platform that brings artificial intelligence, autonomous AI",
-      "source": "dexscreener boosts",
-      "score": 35,
-      "risk": "HIGH RISK",
-      "flags": [
-        "low 24h volume"
-      ],
-      "metrics": {
-        "liquidity_usd": 27562,
-        "volume_h24": 1102,
-        "price_change_h24": 0.01,
-        "buys_h24": 91,
-        "sells_h24": 85,
-        "pair_age_hours": 59.5
-      }
-    },
-    {
       "name": "$WOFL \u2014 WOFL (solana)",
       "url": "https://dexscreener.com/solana/ehxwynkgfb5ajcu7xer9tojk9tk8pgksszpa96ugifhx",
       "kind": "meme watch",
@@ -123,36 +62,125 @@
       "risk": "HIGH RISK",
       "flags": [
         "pair under 24h old",
-        "already +609% in 24h \u2014 chasing"
+        "already +592% in 24h \u2014 chasing"
       ],
       "metrics": {
-        "liquidity_usd": 30830,
-        "volume_h24": 514131,
-        "price_change_h24": 609,
-        "buys_h24": 3808,
-        "sells_h24": 3414,
-        "pair_age_hours": 5.8
+        "liquidity_usd": 30571,
+        "volume_h24": 567094,
+        "price_change_h24": 592,
+        "buys_h24": 4201,
+        "sells_h24": 3844,
+        "pair_age_hours": 7.4
       }
     },
     {
-      "name": "$UNION DUES \u2014 401Crypto (solana)",
-      "url": "https://dexscreener.com/solana/mpfrcfwsjnd7lsrncdezjmfwafbbdcioperf1taxmbp",
+      "name": "$Wifyear \u2014 Wifyear (solana)",
+      "url": "https://dexscreener.com/solana/6rkmytetkegkb4xqeygvbkviq9x9c4myw46grngppump",
       "kind": "meme watch",
       "cost": "paid/risky",
-      "note": "The real Midwest Token for the working people.\nStarted with Indiana Auto and merged to INDIANA MICH UNION DUES.\nWe have workers all over the",
+      "note": "Last year, $WIFYEAR hit a $2.2M market cap.\n\nFirst-ever New Year\u2019s launch. Proven seasonal runner.\n\nGoing LIVE 24/7 for the final 4 days of ",
       "source": "dexscreener boosts",
-      "score": 15,
+      "score": 22,
       "risk": "EXTREME RISK",
       "flags": [
-        "liquidity under $5k \u2014 one sell can nuke it"
+        "pair under 24h old",
+        "already +615% in 24h \u2014 chasing"
       ],
       "metrics": {
-        "liquidity_usd": 3614,
-        "volume_h24": 19336,
-        "price_change_h24": -14.89,
-        "buys_h24": 651,
-        "sells_h24": 633,
-        "pair_age_hours": 62.1
+        "liquidity_usd": 27585,
+        "volume_h24": 338703,
+        "price_change_h24": 615,
+        "buys_h24": 3063,
+        "sells_h24": 2603,
+        "pair_age_hours": 1.5
+      }
+    },
+    {
+      "name": "$2028 \u2014 2028 (solana)",
+      "url": "https://dexscreener.com/solana/9v8w3vdrwhxvqndbyfwanrucz5ogymz1t1kfhjsgpump",
+      "kind": "meme watch",
+      "cost": "paid/risky",
+      "note": "2028",
+      "source": "dexscreener boosts",
+      "score": 22,
+      "risk": "EXTREME RISK",
+      "flags": [
+        "thin liquidity (<$25k)",
+        "pair under 24h old"
+      ],
+      "metrics": {
+        "liquidity_usd": 12013,
+        "volume_h24": 140680,
+        "price_change_h24": 38.13,
+        "buys_h24": 1435,
+        "sells_h24": 1396,
+        "pair_age_hours": 3.2
+      }
+    },
+    {
+      "name": "$QZEC \u2014 Quantum Zcash (solana)",
+      "url": "https://dexscreener.com/solana/7szhlvgriohmfyvajjfpbb2btxdnti1dd6ntmh1mpump",
+      "kind": "meme watch",
+      "cost": "paid/risky",
+      "note": "quantum computers tried to crack me. now they mine green candles \ud83d\udee1",
+      "source": "dexscreener boosts",
+      "score": 20,
+      "risk": "EXTREME RISK",
+      "flags": [
+        "pair under 1h old",
+        "already +1005% in 24h \u2014 chasing"
+      ],
+      "metrics": {
+        "liquidity_usd": 62476,
+        "volume_h24": 620956,
+        "price_change_h24": 1005,
+        "buys_h24": 8772,
+        "sells_h24": 3781,
+        "pair_age_hours": 0.6
+      }
+    },
+    {
+      "name": "$Max \u2014 Pontifex Maximus (solana)",
+      "url": "https://dexscreener.com/solana/dbnpnstqcwkpc4ghu3atte75sptpq1wr87dvjhctpump",
+      "kind": "meme watch",
+      "cost": "paid/risky",
+      "note": "Pontifex Maximus of Pope Leo XIV's",
+      "source": "dexscreener boosts",
+      "score": 20,
+      "risk": "EXTREME RISK",
+      "flags": [
+        "pair under 1h old",
+        "already +542% in 24h \u2014 chasing"
+      ],
+      "metrics": {
+        "liquidity_usd": 47292,
+        "volume_h24": 591122,
+        "price_change_h24": 542,
+        "buys_h24": 7655,
+        "sells_h24": 4214,
+        "pair_age_hours": 0.7
+      }
+    },
+    {
+      "name": "$2027 \u2014 Official 2027 coin (solana)",
+      "url": "https://dexscreener.com/solana/guxxtlxzx4wdjjgja2mtjayjdvaduudvrqhahtmkpump",
+      "kind": "meme watch",
+      "cost": "paid/risky",
+      "note": "2027 is coming soon",
+      "source": "dexscreener boosts",
+      "score": 10,
+      "risk": "EXTREME RISK",
+      "flags": [
+        "pair under 1h old",
+        "already +486% in 24h \u2014 chasing"
+      ],
+      "metrics": {
+        "liquidity_usd": 40789,
+        "volume_h24": 465946,
+        "price_change_h24": 486,
+        "buys_h24": 18713,
+        "sells_h24": 1571,
+        "pair_age_hours": 0.7
       }
     },
     {
@@ -175,30 +203,7 @@
         "price_change_h24": -98.28,
         "buys_h24": 97243,
         "sells_h24": 66814,
-        "pair_age_hours": 16.6
-      }
-    },
-    {
-      "name": "$2028 \u2014 2028 (solana)",
-      "url": "https://dexscreener.com/solana/9v8w3vdrwhxvqndbyfwanrucz5ogymz1t1kfhjsgpump",
-      "kind": "meme watch",
-      "cost": "paid/risky",
-      "note": "2028",
-      "source": "dexscreener boosts",
-      "score": 7,
-      "risk": "EXTREME RISK",
-      "flags": [
-        "thin liquidity (<$25k)",
-        "pair under 24h old",
-        "already +324% in 24h \u2014 chasing"
-      ],
-      "metrics": {
-        "liquidity_usd": 17246,
-        "volume_h24": 131353,
-        "price_change_h24": 324,
-        "buys_h24": 1327,
-        "sells_h24": 1303,
-        "pair_age_hours": 1.7
+        "pair_age_hours": 18.2
       }
     },
     {
@@ -213,15 +218,15 @@
       "flags": [
         "liquidity under $5k \u2014 one sell can nuke it",
         "pair under 24h old",
-        "down -71% in 24h"
+        "down -92% in 24h"
       ],
       "metrics": {
-        "liquidity_usd": 4499,
-        "volume_h24": 79132,
-        "price_change_h24": -70.51,
-        "buys_h24": 1675,
-        "sells_h24": 1594,
-        "pair_age_hours": 2.9
+        "liquidity_usd": 1852,
+        "volume_h24": 80967,
+        "price_change_h24": -91.98,
+        "buys_h24": 1717,
+        "sells_h24": 1663,
+        "pair_age_hours": 4.5
       }
     }
   ]
