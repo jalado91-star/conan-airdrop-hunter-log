@@ -1,5 +1,5 @@
 {
-  "scanned_at": "2026-12-29 19:17 UTC",
+  "scanned_at": "2026-12-29 19:25 UTC",
   "leads": [
     {
       "name": "Zentra Finance quests",
@@ -62,12 +62,12 @@
       "risk": "RISKY",
       "flags": [],
       "metrics": {
-        "liquidity_usd": 35669,
-        "volume_h24": 886252,
-        "price_change_h24": -48.28,
-        "buys_h24": 7952,
-        "sells_h24": 8338,
-        "pair_age_hours": 42.2
+        "liquidity_usd": 36916,
+        "volume_h24": 895256,
+        "price_change_h24": -46.61,
+        "buys_h24": 8034,
+        "sells_h24": 8415,
+        "pair_age_hours": 42.3
       }
     },
     {
@@ -81,12 +81,12 @@
       "risk": "RISKY",
       "flags": [],
       "metrics": {
-        "liquidity_usd": 95730,
-        "volume_h24": 54779,
-        "price_change_h24": 7.57,
-        "buys_h24": 19561,
-        "sells_h24": 6743,
-        "pair_age_hours": 524.8
+        "liquidity_usd": 94481,
+        "volume_h24": 55124,
+        "price_change_h24": 4.73,
+        "buys_h24": 19568,
+        "sells_h24": 6753,
+        "pair_age_hours": 524.9
       }
     },
     {
@@ -103,12 +103,12 @@
         "down -84% in 24h"
       ],
       "metrics": {
-        "liquidity_usd": 6204,
-        "volume_h24": 80038,
-        "price_change_h24": -83.95,
-        "buys_h24": 1025,
-        "sells_h24": 910,
-        "pair_age_hours": 3505.9
+        "liquidity_usd": 6161,
+        "volume_h24": 80059,
+        "price_change_h24": -84.1,
+        "buys_h24": 1027,
+        "sells_h24": 911,
+        "pair_age_hours": 3506.1
       }
     },
     {
@@ -122,15 +122,37 @@
       "risk": "EXTREME RISK",
       "flags": [
         "pair under 24h old",
-        "already +654% in 24h \u2014 chasing"
+        "already +686% in 24h \u2014 chasing"
       ],
       "metrics": {
-        "liquidity_usd": 32049,
-        "volume_h24": 463768,
-        "price_change_h24": 654,
-        "buys_h24": 3411,
-        "sells_h24": 3055,
-        "pair_age_hours": 4.8
+        "liquidity_usd": 32610,
+        "volume_h24": 470414,
+        "price_change_h24": 686,
+        "buys_h24": 3452,
+        "sells_h24": 3093,
+        "pair_age_hours": 4.9
+      }
+    },
+    {
+      "name": "$DEATH \u2014 Live Until Death (solana)",
+      "url": "https://dexscreener.com/solana/hnncgfwrfwki8j5ujwzxdcewr2guw9zwlz1waqe7pump",
+      "kind": "meme watch",
+      "cost": "paid/risky",
+      "note": "",
+      "source": "dexscreener boosts",
+      "score": 22,
+      "risk": "EXTREME RISK",
+      "flags": [
+        "thin liquidity (<$25k)",
+        "pair under 24h old"
+      ],
+      "metrics": {
+        "liquidity_usd": 7131,
+        "volume_h24": 72157,
+        "price_change_h24": -35.76,
+        "buys_h24": 1546,
+        "sells_h24": 1486,
+        "pair_age_hours": 2.0
       }
     },
     {
@@ -151,30 +173,7 @@
         "price_change_h24": -18.21,
         "buys_h24": 634,
         "sells_h24": 615,
-        "pair_age_hours": 61.1
-      }
-    },
-    {
-      "name": "$DEATH \u2014 Live Until Death (solana)",
-      "url": "https://dexscreener.com/solana/hnncgfwrfwki8j5ujwzxdcewr2guw9zwlz1waqe7pump",
-      "kind": "meme watch",
-      "cost": "paid/risky",
-      "note": "",
-      "source": "dexscreener boosts",
-      "score": 12,
-      "risk": "EXTREME RISK",
-      "flags": [
-        "thin liquidity (<$25k)",
-        "pair under 24h old",
-        "down -53% in 24h"
-      ],
-      "metrics": {
-        "liquidity_usd": 5931,
-        "volume_h24": 70721,
-        "price_change_h24": -53.31,
-        "buys_h24": 1531,
-        "sells_h24": 1477,
-        "pair_age_hours": 1.9
+        "pair_age_hours": 61.3
       }
     },
     {
@@ -197,7 +196,7 @@
         "price_change_h24": -98.38,
         "buys_h24": 97242,
         "sells_h24": 66813,
-        "pair_age_hours": 15.6
+        "pair_age_hours": 15.7
       }
     },
     {
@@ -212,15 +211,15 @@
       "flags": [
         "thin liquidity (<$25k)",
         "pair under 1h old",
-        "already +530% in 24h \u2014 chasing"
+        "already +364% in 24h \u2014 chasing"
       ],
       "metrics": {
-        "liquidity_usd": 20379,
-        "volume_h24": 119297,
-        "price_change_h24": 530,
-        "buys_h24": 1154,
-        "sells_h24": 1158,
-        "pair_age_hours": 0.6
+        "liquidity_usd": 17990,
+        "volume_h24": 122662,
+        "price_change_h24": 364,
+        "buys_h24": 1209,
+        "sells_h24": 1195,
+        "pair_age_hours": 0.8
       }
     }
   ]
