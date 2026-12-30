@@ -1,5 +1,5 @@
 {
-  "scanned_at": "2026-12-29 23:57 UTC",
+  "scanned_at": "2026-12-30 03:39 UTC",
   "leads": [
     {
       "name": "Zentra Finance quests",
@@ -58,19 +58,40 @@
       "cost": "paid/risky",
       "note": "2027 is coming soon",
       "source": "dexscreener boosts",
+      "score": 47,
+      "risk": "RISKY",
+      "flags": [
+        "pair under 24h old"
+      ],
+      "metrics": {
+        "liquidity_usd": 29539,
+        "volume_h24": 1275293,
+        "price_change_h24": 189,
+        "buys_h24": 113434,
+        "sells_h24": 12268,
+        "pair_age_hours": 6.5
+      }
+    },
+    {
+      "name": "$Claudinator \u2014 The Claude Terminator (solana)",
+      "url": "https://dexscreener.com/solana/ggubqzljshoknwj8btqftg5chks8em5dd8gjb1rzpump",
+      "kind": "meme watch",
+      "cost": "paid/risky",
+      "note": "Anthropic is helping humanity meanwhile the Claude turned into Claudinator",
+      "source": "dexscreener boosts",
       "score": 32,
       "risk": "HIGH RISK",
       "flags": [
         "pair under 24h old",
-        "already +636% in 24h \u2014 chasing"
+        "already +941% in 24h \u2014 chasing"
       ],
       "metrics": {
-        "liquidity_usd": 46777,
-        "volume_h24": 882216,
-        "price_change_h24": 636,
-        "buys_h24": 59321,
-        "sells_h24": 8688,
-        "pair_age_hours": 2.8
+        "liquidity_usd": 62103,
+        "volume_h24": 1496138,
+        "price_change_h24": 941,
+        "buys_h24": 26546,
+        "sells_h24": 12987,
+        "pair_age_hours": 4.2
       }
     },
     {
@@ -84,15 +105,15 @@
       "risk": "HIGH RISK",
       "flags": [
         "pair under 24h old",
-        "already +1235% in 24h \u2014 chasing"
+        "already +1320% in 24h \u2014 chasing"
       ],
       "metrics": {
-        "liquidity_usd": 69517,
-        "volume_h24": 971120,
-        "price_change_h24": 1235,
-        "buys_h24": 30431,
-        "sells_h24": 19281,
-        "pair_age_hours": 2.7
+        "liquidity_usd": 72514,
+        "volume_h24": 1382937,
+        "price_change_h24": 1320,
+        "buys_h24": 65758,
+        "sells_h24": 35604,
+        "pair_age_hours": 6.4
       }
     },
     {
@@ -106,15 +127,15 @@
       "risk": "HIGH RISK",
       "flags": [
         "pair under 24h old",
-        "already +1286% in 24h \u2014 chasing"
+        "already +1789% in 24h \u2014 chasing"
       ],
       "metrics": {
-        "liquidity_usd": 71063,
-        "volume_h24": 999570,
-        "price_change_h24": 1286,
-        "buys_h24": 25906,
-        "sells_h24": 12694,
-        "pair_age_hours": 2.8
+        "liquidity_usd": 84052,
+        "volume_h24": 1449417,
+        "price_change_h24": 1789,
+        "buys_h24": 66102,
+        "sells_h24": 31784,
+        "pair_age_hours": 6.4
       }
     },
     {
@@ -128,37 +149,15 @@
       "risk": "HIGH RISK",
       "flags": [
         "pair under 24h old",
-        "already +515% in 24h \u2014 chasing"
+        "already +485% in 24h \u2014 chasing"
       ],
       "metrics": {
-        "liquidity_usd": 28988,
-        "volume_h24": 593638,
-        "price_change_h24": 515,
-        "buys_h24": 4438,
-        "sells_h24": 4107,
-        "pair_age_hours": 9.4
-      }
-    },
-    {
-      "name": "$Claudinator \u2014 The Claude Terminator (solana)",
-      "url": "https://dexscreener.com/solana/ggubqzljshoknwj8btqftg5chks8em5dd8gjb1rzpump",
-      "kind": "meme watch",
-      "cost": "paid/risky",
-      "note": "Anthropic is helping humanity meanwhile the Claude turned into Claudinator",
-      "source": "dexscreener boosts",
-      "score": 20,
-      "risk": "EXTREME RISK",
-      "flags": [
-        "pair under 1h old",
-        "already +2564% in 24h \u2014 chasing"
-      ],
-      "metrics": {
-        "liquidity_usd": 67365,
-        "volume_h24": 690020,
-        "price_change_h24": 2564,
-        "buys_h24": 6981,
-        "sells_h24": 3642,
-        "pair_age_hours": 0.5
+        "liquidity_usd": 28396,
+        "volume_h24": 627037,
+        "price_change_h24": 485,
+        "buys_h24": 4676,
+        "sells_h24": 4523,
+        "pair_age_hours": 13.1
       }
     },
     {
@@ -180,8 +179,8 @@
         "volume_h24": 1410632,
         "price_change_h24": -98.23,
         "buys_h24": 97283,
-        "sells_h24": 66857,
-        "pair_age_hours": 20.2
+        "sells_h24": 66858,
+        "pair_age_hours": 23.9
       }
     },
     {
@@ -199,17 +198,17 @@
         "down -90% in 24h"
       ],
       "metrics": {
-        "liquidity_usd": 2301,
-        "volume_h24": 397239,
-        "price_change_h24": -90.38,
-        "buys_h24": 3389,
-        "sells_h24": 3411,
-        "pair_age_hours": 3.5
+        "liquidity_usd": 2295,
+        "volume_h24": 397367,
+        "price_change_h24": -90.41,
+        "buys_h24": 3396,
+        "sells_h24": 3425,
+        "pair_age_hours": 7.2
       }
     },
     {
-      "name": "$DEATH \u2014 Live Until Death (solana)",
-      "url": "https://dexscreener.com/solana/hnncgfwrfwki8j5ujwzxdcewr2guw9zwlz1waqe7pump",
+      "name": "$1 \u2014 Number One Coin (solana)",
+      "url": "https://dexscreener.com/solana/9cxknlzulmctnuvrpaq1apwieyuac8qsx3h7hgkopump",
       "kind": "meme watch",
       "cost": "paid/risky",
       "note": "",
@@ -218,16 +217,16 @@
       "risk": "EXTREME RISK",
       "flags": [
         "liquidity under $5k \u2014 one sell can nuke it",
-        "pair under 24h old",
-        "down -93% in 24h"
+        "pair under 1h old",
+        "down -84% in 24h"
       ],
       "metrics": {
-        "liquidity_usd": 1737,
-        "volume_h24": 81030,
-        "price_change_h24": -92.62,
-        "buys_h24": 1719,
-        "sells_h24": 1673,
-        "pair_age_hours": 6.6
+        "liquidity_usd": 3105,
+        "volume_h24": 75424,
+        "price_change_h24": -83.51,
+        "buys_h24": 2062,
+        "sells_h24": 2109,
+        "pair_age_hours": 0.9
       }
     }
   ]
