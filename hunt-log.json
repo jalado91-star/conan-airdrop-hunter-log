@@ -1,5 +1,5 @@
 {
-  "scanned_at": "2026-12-30 04:11 UTC",
+  "scanned_at": "2026-12-30 05:26 UTC",
   "leads": [
     {
       "name": "Zentra Finance quests",
@@ -62,59 +62,15 @@
       "risk": "HIGH RISK",
       "flags": [
         "pair under 24h old",
-        "already +926% in 24h \u2014 chasing"
+        "already +1025% in 24h \u2014 chasing"
       ],
       "metrics": {
-        "liquidity_usd": 61522,
-        "volume_h24": 1521835,
-        "price_change_h24": 926,
-        "buys_h24": 28423,
-        "sells_h24": 13973,
-        "pair_age_hours": 4.8
-      }
-    },
-    {
-      "name": "$2027 \u2014 Official 2027 coin (solana)",
-      "url": "https://dexscreener.com/solana/guxxtlxzx4wdjjgja2mtjayjdvaduudvrqhahtmkpump",
-      "kind": "meme watch",
-      "cost": "paid/risky",
-      "note": "2027 is coming soon",
-      "source": "dexscreener boosts",
-      "score": 32,
-      "risk": "HIGH RISK",
-      "flags": [
-        "thin liquidity (<$25k)",
-        "pair under 24h old"
-      ],
-      "metrics": {
-        "liquidity_usd": 24636,
-        "volume_h24": 1296361,
-        "price_change_h24": 104,
-        "buys_h24": 118411,
-        "sells_h24": 12633,
-        "pair_age_hours": 7.0
-      }
-    },
-    {
-      "name": "$QZEC \u2014 Quantum Zcash (solana)",
-      "url": "https://dexscreener.com/solana/7szhlvgriohmfyvajjfpbb2btxdnti1dd6ntmh1mpump",
-      "kind": "meme watch",
-      "cost": "paid/risky",
-      "note": "quantum computers tried to crack me. now they mine green candles \ud83d\udee1",
-      "source": "dexscreener boosts",
-      "score": 32,
-      "risk": "HIGH RISK",
-      "flags": [
-        "pair under 24h old",
-        "already +1244% in 24h \u2014 chasing"
-      ],
-      "metrics": {
-        "liquidity_usd": 70440,
-        "volume_h24": 1427860,
-        "price_change_h24": 1244,
-        "buys_h24": 70166,
-        "sells_h24": 38673,
-        "pair_age_hours": 6.9
+        "liquidity_usd": 65336,
+        "volume_h24": 1621582,
+        "price_change_h24": 1025,
+        "buys_h24": 35398,
+        "sells_h24": 16782,
+        "pair_age_hours": 6.0
       }
     },
     {
@@ -128,37 +84,15 @@
       "risk": "HIGH RISK",
       "flags": [
         "pair under 24h old",
-        "already +1714% in 24h \u2014 chasing"
+        "already +609% in 24h \u2014 chasing"
       ],
       "metrics": {
-        "liquidity_usd": 82192,
-        "volume_h24": 1488575,
-        "price_change_h24": 1714,
-        "buys_h24": 69854,
-        "sells_h24": 34389,
-        "pair_age_hours": 7.0
-      }
-    },
-    {
-      "name": "$WOFL \u2014 WOFL (solana)",
-      "url": "https://dexscreener.com/solana/ehxwynkgfb5ajcu7xer9tojk9tk8pgksszpa96ugifhx",
-      "kind": "meme watch",
-      "cost": "paid/risky",
-      "note": "The Pepe Killer",
-      "source": "dexscreener boosts",
-      "score": 32,
-      "risk": "HIGH RISK",
-      "flags": [
-        "pair under 24h old",
-        "already +491% in 24h \u2014 chasing"
-      ],
-      "metrics": {
-        "liquidity_usd": 28556,
-        "volume_h24": 629923,
-        "price_change_h24": 491,
-        "buys_h24": 4690,
-        "sells_h24": 4554,
-        "pair_age_hours": 13.7
+        "liquidity_usd": 51924,
+        "volume_h24": 1706339,
+        "price_change_h24": 609,
+        "buys_h24": 78741,
+        "sells_h24": 40631,
+        "pair_age_hours": 8.2
       }
     },
     {
@@ -176,11 +110,79 @@
       ],
       "metrics": {
         "liquidity_usd": 1548,
-        "volume_h24": 1030090,
-        "price_change_h24": -99.51,
-        "buys_h24": 93066,
-        "sells_h24": 65237,
-        "pair_age_hours": 24.5
+        "volume_h24": 969548,
+        "price_change_h24": -99.64,
+        "buys_h24": 90590,
+        "sells_h24": 63007,
+        "pair_age_hours": 25.7
+      }
+    },
+    {
+      "name": "$7M \u2014 7M Before 2027 (solana)",
+      "url": "https://dexscreener.com/solana/6f4chaj5uuhp4ffsghwgzxvsslumau51np2khjgxpump",
+      "kind": "meme watch",
+      "cost": "paid/risky",
+      "note": "7M before 2027. \n\nOne goal. One deadline. One community.\n\nGoing live until New years to help push\n\nWe have done it before. Now lets do it ag",
+      "source": "dexscreener boosts",
+      "score": 10,
+      "risk": "EXTREME RISK",
+      "flags": [
+        "pair under 1h old",
+        "already +779% in 24h \u2014 chasing"
+      ],
+      "metrics": {
+        "liquidity_usd": 30978,
+        "volume_h24": 294298,
+        "price_change_h24": 779,
+        "buys_h24": 6289,
+        "sells_h24": 5698,
+        "pair_age_hours": 0.9
+      }
+    },
+    {
+      "name": "$2027 \u2014 Official 2027 coin (solana)",
+      "url": "https://dexscreener.com/solana/guxxtlxzx4wdjjgja2mtjayjdvaduudvrqhahtmkpump",
+      "kind": "meme watch",
+      "cost": "paid/risky",
+      "note": "2027 is coming soon",
+      "source": "dexscreener boosts",
+      "score": 7,
+      "risk": "EXTREME RISK",
+      "flags": [
+        "liquidity under $5k \u2014 one sell can nuke it",
+        "pair under 24h old",
+        "down -98% in 24h"
+      ],
+      "metrics": {
+        "liquidity_usd": 1542,
+        "volume_h24": 1431962,
+        "price_change_h24": -98,
+        "buys_h24": 128437,
+        "sells_h24": 18902,
+        "pair_age_hours": 8.3
+      }
+    },
+    {
+      "name": "$QZEC \u2014 Quantum Zcash (solana)",
+      "url": "https://dexscreener.com/solana/7szhlvgriohmfyvajjfpbb2btxdnti1dd6ntmh1mpump",
+      "kind": "meme watch",
+      "cost": "paid/risky",
+      "note": "quantum computers tried to crack me. now they mine green candles \ud83d\udee1",
+      "source": "dexscreener boosts",
+      "score": 7,
+      "risk": "EXTREME RISK",
+      "flags": [
+        "liquidity under $5k \u2014 one sell can nuke it",
+        "pair under 24h old",
+        "down -98% in 24h"
+      ],
+      "metrics": {
+        "liquidity_usd": 1411,
+        "volume_h24": 1543338,
+        "price_change_h24": -98.44,
+        "buys_h24": 77771,
+        "sells_h24": 54660,
+        "pair_age_hours": 8.2
       }
     },
     {
@@ -198,12 +200,12 @@
         "down -90% in 24h"
       ],
       "metrics": {
-        "liquidity_usd": 2342,
-        "volume_h24": 397419,
-        "price_change_h24": -90.13,
-        "buys_h24": 3398,
-        "sells_h24": 3426,
-        "pair_age_hours": 7.8
+        "liquidity_usd": 2424,
+        "volume_h24": 397439,
+        "price_change_h24": -89.67,
+        "buys_h24": 3399,
+        "sells_h24": 3427,
+        "pair_age_hours": 9.0
       }
     },
     {
@@ -218,15 +220,15 @@
       "flags": [
         "liquidity under $5k \u2014 one sell can nuke it",
         "pair under 24h old",
-        "down -87% in 24h"
+        "down -88% in 24h"
       ],
       "metrics": {
-        "liquidity_usd": 2596,
-        "volume_h24": 75949,
-        "price_change_h24": -87.26,
-        "buys_h24": 2070,
-        "sells_h24": 2143,
-        "pair_age_hours": 1.4
+        "liquidity_usd": 2518,
+        "volume_h24": 78432,
+        "price_change_h24": -87.95,
+        "buys_h24": 2106,
+        "sells_h24": 2188,
+        "pair_age_hours": 2.7
       }
     }
   ]
