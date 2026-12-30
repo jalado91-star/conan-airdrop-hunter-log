@@ -62,14 +62,14 @@
       "risk": "HIGH RISK",
       "flags": [
         "pair under 24h old",
-        "already +742% in 24h \u2014 chasing"
+        "already +751% in 24h \u2014 chasing"
       ],
       "metrics": {
-        "liquidity_usd": 57423,
-        "volume_h24": 2231307,
-        "price_change_h24": 742,
-        "buys_h24": 78073,
-        "sells_h24": 41848,
+        "liquidity_usd": 57740,
+        "volume_h24": 2231523,
+        "price_change_h24": 751,
+        "buys_h24": 78123,
+        "sells_h24": 41873,
         "pair_age_hours": 13.1
       }
     },
@@ -86,10 +86,10 @@
         "thin liquidity (<$25k)"
       ],
       "metrics": {
-        "liquidity_usd": 24614,
-        "volume_h24": 443423,
-        "price_change_h24": -42.23,
-        "buys_h24": 7515,
+        "liquidity_usd": 24878,
+        "volume_h24": 443424,
+        "price_change_h24": -40.99,
+        "buys_h24": 7517,
         "sells_h24": 6032,
         "pair_age_hours": 32.5
       }
@@ -159,7 +159,7 @@
         "volume_h24": 1543383,
         "price_change_h24": -98.52,
         "buys_h24": 77775,
-        "sells_h24": 54679,
+        "sells_h24": 54680,
         "pair_age_hours": 15.2
       }
     },
