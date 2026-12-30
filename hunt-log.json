@@ -1,8 +1,9 @@
 {
-  "scanned_at": "2026-12-30 12:32 UTC",
+  "scanned_at": "2026-12-30 12:41 UTC",
   "leads": [
     {
       "name": "Zentra Finance quests",
+      "slug": "zentra",
       "url": "https://app.zentraone.xyz/quests",
       "kind": "quest XP",
       "cost": "free",
@@ -13,6 +14,7 @@
     },
     {
       "name": "Polyester testnet",
+      "slug": "polyester",
       "url": "https://testnet.polyester.com",
       "kind": "testnet trading",
       "cost": "free",
@@ -23,6 +25,7 @@
     },
     {
       "name": "Bullgem mining",
+      "slug": "bullgem",
       "url": "https://gem.bullshot.io/",
       "kind": "free mining game",
       "cost": "free",
@@ -33,6 +36,7 @@
     },
     {
       "name": "Wide Worlds campaigns",
+      "slug": "wideworlds",
       "url": "https://wideworlds.com",
       "kind": "creator campaign",
       "cost": "free",
@@ -43,6 +47,7 @@
     },
     {
       "name": "RollerCoin free events",
+      "slug": "rollercoin",
       "url": "https://rollercoin.com",
       "kind": "free game event",
       "cost": "free",
@@ -58,19 +63,21 @@
       "cost": "paid/risky",
       "note": "Anthropic is helping humanity meanwhile the Claude turned into Claudinator",
       "source": "dexscreener boosts",
+      "banner_img": "https://cdn.dexscreener.com/cms/images/ottrkHk6Szt0pfU9?width=1500&height=500&quality=95&format=auto",
+      "logo_img": "https://cdn.dexscreener.com/cms/images/NxdELMd03vThqbai?width=800&height=800&quality=95&format=auto",
       "score": 32,
       "risk": "HIGH RISK",
       "flags": [
         "pair under 24h old",
-        "already +739% in 24h \u2014 chasing"
+        "already +819% in 24h \u2014 chasing"
       ],
       "metrics": {
-        "liquidity_usd": 57335,
-        "volume_h24": 2232049,
-        "price_change_h24": 739,
-        "buys_h24": 78215,
-        "sells_h24": 41903,
-        "pair_age_hours": 13.1
+        "liquidity_usd": 60094,
+        "volume_h24": 2245937,
+        "price_change_h24": 819,
+        "buys_h24": 79082,
+        "sells_h24": 42383,
+        "pair_age_hours": 13.3
       }
     },
     {
@@ -80,18 +87,20 @@
       "cost": "paid/risky",
       "note": "Spoderman Fidel mogged by USA",
       "source": "dexscreener boosts",
+      "banner_img": "https://cdn.dexscreener.com/cms/images/2FCzh9v5HGGfVTy8?width=1500&height=500&quality=95&format=auto",
+      "logo_img": "https://cdn.dexscreener.com/cms/images/7OWXmZ_choFh5xFq?width=800&height=800&quality=95&format=auto",
       "score": 30,
       "risk": "HIGH RISK",
       "flags": [
         "thin liquidity (<$25k)"
       ],
       "metrics": {
-        "liquidity_usd": 24882,
-        "volume_h24": 443192,
-        "price_change_h24": -41.24,
-        "buys_h24": 7513,
-        "sells_h24": 6027,
-        "pair_age_hours": 32.5
+        "liquidity_usd": 24088,
+        "volume_h24": 443400,
+        "price_change_h24": -44.3,
+        "buys_h24": 7495,
+        "sells_h24": 6011,
+        "pair_age_hours": 32.6
       }
     },
     {
@@ -101,20 +110,22 @@
       "cost": "paid/risky",
       "note": "7M before 2027. \n\nOne goal. One deadline. One community.\n\nGoing live until New years to help push\n\nWe have done it before. Now lets do it ag",
       "source": "dexscreener boosts",
+      "banner_img": "https://cdn.dexscreener.com/cms/images/U-CLDiiGDCIBkPHq?width=1500&height=500&quality=95&format=auto",
+      "logo_img": "https://cdn.dexscreener.com/cms/images/3zwfOOxgzDbxWiYU?width=800&height=800&quality=95&format=auto",
       "score": 12,
       "risk": "EXTREME RISK",
       "flags": [
         "thin liquidity (<$25k)",
         "pair under 24h old",
-        "down -57% in 24h"
+        "down -56% in 24h"
       ],
       "metrics": {
-        "liquidity_usd": 6118,
-        "volume_h24": 491671,
-        "price_change_h24": -57.35,
-        "buys_h24": 10479,
-        "sells_h24": 10571,
-        "pair_age_hours": 8.0
+        "liquidity_usd": 6192,
+        "volume_h24": 491742,
+        "price_change_h24": -56.45,
+        "buys_h24": 10482,
+        "sells_h24": 10572,
+        "pair_age_hours": 8.2
       }
     },
     {
@@ -124,6 +135,8 @@
       "cost": "paid/risky",
       "note": "2027 is coming soon",
       "source": "dexscreener boosts",
+      "banner_img": "https://cdn.dexscreener.com/cms/images/S4Z86FgjBToVRt56?width=1500&height=500&quality=95&format=auto",
+      "logo_img": "https://cdn.dexscreener.com/cms/images/-G_91fMJa5l0vrms?width=800&height=800&quality=95&format=auto",
       "score": 7,
       "risk": "EXTREME RISK",
       "flags": [
@@ -132,12 +145,12 @@
         "down -98% in 24h"
       ],
       "metrics": {
-        "liquidity_usd": 1724,
-        "volume_h24": 1432965,
-        "price_change_h24": -97.7,
-        "buys_h24": 128488,
-        "sells_h24": 31560,
-        "pair_age_hours": 15.4
+        "liquidity_usd": 1732,
+        "volume_h24": 1432976,
+        "price_change_h24": -97.68,
+        "buys_h24": 128489,
+        "sells_h24": 31561,
+        "pair_age_hours": 15.5
       }
     },
     {
@@ -147,6 +160,8 @@
       "cost": "paid/risky",
       "note": "quantum computers tried to crack me. now they mine green candles \ud83d\udee1",
       "source": "dexscreener boosts",
+      "banner_img": "https://cdn.dexscreener.com/cms/images/8x7gN0cMkUlu0upl?width=1500&height=500&quality=95&format=auto",
+      "logo_img": "https://cdn.dexscreener.com/cms/images/dAYNKVST1H_akp32?width=800&height=800&quality=95&format=auto",
       "score": 7,
       "risk": "EXTREME RISK",
       "flags": [
@@ -159,8 +174,8 @@
         "volume_h24": 1543383,
         "price_change_h24": -98.52,
         "buys_h24": 77775,
-        "sells_h24": 54680,
-        "pair_age_hours": 15.3
+        "sells_h24": 54681,
+        "pair_age_hours": 15.4
       }
     },
     {
@@ -170,6 +185,8 @@
       "cost": "paid/risky",
       "note": "Pontifex Maximus of Pope Leo XIV's",
       "source": "dexscreener boosts",
+      "banner_img": "https://cdn.dexscreener.com/cms/images/GP1-57PDAoj9qotp?width=1500&height=500&quality=95&format=auto",
+      "logo_img": "https://cdn.dexscreener.com/cms/images/6leFaxFVBwB9lGKP?width=800&height=800&quality=95&format=auto",
       "score": 7,
       "risk": "EXTREME RISK",
       "flags": [
@@ -183,7 +200,7 @@
         "price_change_h24": -98.24,
         "buys_h24": 80604,
         "sells_h24": 47784,
-        "pair_age_hours": 15.3
+        "pair_age_hours": 15.5
       }
     },
     {
@@ -193,6 +210,8 @@
       "cost": "paid/risky",
       "note": "Last year, $WIFYEAR hit a $2.2M market cap.\n\nFirst-ever New Year\u2019s launch. Proven seasonal runner.\n\nGoing LIVE 24/7 for the final 4 days of ",
       "source": "dexscreener boosts",
+      "banner_img": "https://cdn.dexscreener.com/cms/images/OqIx9JsOcpy-nOrA?width=1500&height=500&quality=95&format=auto",
+      "logo_img": "https://cdn.dexscreener.com/cms/images/iNlVoyDFxeysuDO1?width=800&height=800&quality=95&format=auto",
       "score": 0,
       "risk": "EXTREME RISK",
       "flags": [
@@ -206,7 +225,7 @@
         "price_change_h24": -90.17,
         "buys_h24": 3399,
         "sells_h24": 3434,
-        "pair_age_hours": 16.1
+        "pair_age_hours": 16.3
       }
     },
     {
@@ -216,6 +235,8 @@
       "cost": "paid/risky",
       "note": "",
       "source": "dexscreener boosts",
+      "banner_img": "https://cdn.dexscreener.com/cms/images/kptYEaaqjo8FksHn?width=1500&height=500&quality=95&format=auto",
+      "logo_img": "https://cdn.dexscreener.com/cms/images/gu5eS1p5ieFoIRfO?width=800&height=800&quality=95&format=auto",
       "score": 0,
       "risk": "EXTREME RISK",
       "flags": [
@@ -229,7 +250,7 @@
         "price_change_h24": -90.18,
         "buys_h24": 2142,
         "sells_h24": 2227,
-        "pair_age_hours": 9.8
+        "pair_age_hours": 9.9
       }
     }
   ]
