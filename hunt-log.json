@@ -1,5 +1,5 @@
 {
-  "scanned_at": "2026-12-30 05:26 UTC",
+  "scanned_at": "2026-12-30 12:14 UTC",
   "leads": [
     {
       "name": "Zentra Finance quests",
@@ -62,59 +62,36 @@
       "risk": "HIGH RISK",
       "flags": [
         "pair under 24h old",
-        "already +1025% in 24h \u2014 chasing"
+        "already +653% in 24h \u2014 chasing"
       ],
       "metrics": {
-        "liquidity_usd": 65336,
-        "volume_h24": 1621582,
-        "price_change_h24": 1025,
-        "buys_h24": 35398,
-        "sells_h24": 16782,
-        "pair_age_hours": 6.0
+        "liquidity_usd": 54231,
+        "volume_h24": 2217701,
+        "price_change_h24": 653,
+        "buys_h24": 76204,
+        "sells_h24": 40942,
+        "pair_age_hours": 12.8
       }
     },
     {
-      "name": "$Max \u2014 Pontifex Maximus (solana)",
-      "url": "https://dexscreener.com/solana/dbnpnstqcwkpc4ghu3atte75sptpq1wr87dvjhctpump",
+      "name": "$FIDEL \u2014 Spoderman Fidel (solana)",
+      "url": "https://dexscreener.com/solana/4dquatikwvkpqvm6rnsaz6wuccxs6tlgdhsynguupump",
       "kind": "meme watch",
       "cost": "paid/risky",
-      "note": "Pontifex Maximus of Pope Leo XIV's",
+      "note": "Spoderman Fidel mogged by USA",
       "source": "dexscreener boosts",
-      "score": 32,
+      "score": 30,
       "risk": "HIGH RISK",
       "flags": [
-        "pair under 24h old",
-        "already +609% in 24h \u2014 chasing"
+        "thin liquidity (<$25k)"
       ],
       "metrics": {
-        "liquidity_usd": 51924,
-        "volume_h24": 1706339,
-        "price_change_h24": 609,
-        "buys_h24": 78741,
-        "sells_h24": 40631,
-        "pair_age_hours": 8.2
-      }
-    },
-    {
-      "name": "$SI \u2014 Synthetic Intelligence (solana)",
-      "url": "https://dexscreener.com/solana/cfdrm7hz3acjfnn7goz5mlx6hmafwgyzrur4hgjcpump",
-      "kind": "meme watch",
-      "cost": "paid/risky",
-      "note": "congress said call it synthetic intelligence. i said put it on the chart. no rights, no office, all candles",
-      "source": "dexscreener boosts",
-      "score": 15,
-      "risk": "EXTREME RISK",
-      "flags": [
-        "liquidity under $5k \u2014 one sell can nuke it",
-        "down -100% in 24h"
-      ],
-      "metrics": {
-        "liquidity_usd": 1548,
-        "volume_h24": 969548,
-        "price_change_h24": -99.64,
-        "buys_h24": 90590,
-        "sells_h24": 63007,
-        "pair_age_hours": 25.7
+        "liquidity_usd": 24906,
+        "volume_h24": 445336,
+        "price_change_h24": -38.27,
+        "buys_h24": 7592,
+        "sells_h24": 6084,
+        "pair_age_hours": 32.2
       }
     },
     {
@@ -124,19 +101,20 @@
       "cost": "paid/risky",
       "note": "7M before 2027. \n\nOne goal. One deadline. One community.\n\nGoing live until New years to help push\n\nWe have done it before. Now lets do it ag",
       "source": "dexscreener boosts",
-      "score": 10,
+      "score": 12,
       "risk": "EXTREME RISK",
       "flags": [
-        "pair under 1h old",
-        "already +779% in 24h \u2014 chasing"
+        "thin liquidity (<$25k)",
+        "pair under 24h old",
+        "down -54% in 24h"
       ],
       "metrics": {
-        "liquidity_usd": 30978,
-        "volume_h24": 294298,
-        "price_change_h24": 779,
-        "buys_h24": 6289,
-        "sells_h24": 5698,
-        "pair_age_hours": 0.9
+        "liquidity_usd": 6403,
+        "volume_h24": 491499,
+        "price_change_h24": -53.98,
+        "buys_h24": 10472,
+        "sells_h24": 10560,
+        "pair_age_hours": 7.7
       }
     },
     {
@@ -154,12 +132,12 @@
         "down -98% in 24h"
       ],
       "metrics": {
-        "liquidity_usd": 1542,
-        "volume_h24": 1431962,
-        "price_change_h24": -98,
-        "buys_h24": 128437,
-        "sells_h24": 18902,
-        "pair_age_hours": 8.3
+        "liquidity_usd": 1724,
+        "volume_h24": 1432965,
+        "price_change_h24": -97.7,
+        "buys_h24": 128488,
+        "sells_h24": 31560,
+        "pair_age_hours": 15.1
       }
     },
     {
@@ -174,15 +152,38 @@
       "flags": [
         "liquidity under $5k \u2014 one sell can nuke it",
         "pair under 24h old",
+        "down -99% in 24h"
+      ],
+      "metrics": {
+        "liquidity_usd": 1357,
+        "volume_h24": 1543383,
+        "price_change_h24": -98.51,
+        "buys_h24": 77775,
+        "sells_h24": 54678,
+        "pair_age_hours": 14.9
+      }
+    },
+    {
+      "name": "$Max \u2014 Pontifex Maximus (solana)",
+      "url": "https://dexscreener.com/solana/dbnpnstqcwkpc4ghu3atte75sptpq1wr87dvjhctpump",
+      "kind": "meme watch",
+      "cost": "paid/risky",
+      "note": "Pontifex Maximus of Pope Leo XIV's",
+      "source": "dexscreener boosts",
+      "score": 7,
+      "risk": "EXTREME RISK",
+      "flags": [
+        "liquidity under $5k \u2014 one sell can nuke it",
+        "pair under 24h old",
         "down -98% in 24h"
       ],
       "metrics": {
-        "liquidity_usd": 1411,
-        "volume_h24": 1543338,
-        "price_change_h24": -98.44,
-        "buys_h24": 77771,
-        "sells_h24": 54660,
-        "pair_age_hours": 8.2
+        "liquidity_usd": 1630,
+        "volume_h24": 1927961,
+        "price_change_h24": -98.25,
+        "buys_h24": 80603,
+        "sells_h24": 47784,
+        "pair_age_hours": 15.0
       }
     },
     {
@@ -200,12 +201,12 @@
         "down -90% in 24h"
       ],
       "metrics": {
-        "liquidity_usd": 2424,
-        "volume_h24": 397439,
-        "price_change_h24": -89.67,
+        "liquidity_usd": 2349,
+        "volume_h24": 397488,
+        "price_change_h24": -90.17,
         "buys_h24": 3399,
-        "sells_h24": 3427,
-        "pair_age_hours": 9.0
+        "sells_h24": 3434,
+        "pair_age_hours": 15.8
       }
     },
     {
@@ -220,15 +221,15 @@
       "flags": [
         "liquidity under $5k \u2014 one sell can nuke it",
         "pair under 24h old",
-        "down -88% in 24h"
+        "down -90% in 24h"
       ],
       "metrics": {
-        "liquidity_usd": 2518,
-        "volume_h24": 78432,
-        "price_change_h24": -87.95,
-        "buys_h24": 2106,
-        "sells_h24": 2188,
-        "pair_age_hours": 2.7
+        "liquidity_usd": 2166,
+        "volume_h24": 79523,
+        "price_change_h24": -90.18,
+        "buys_h24": 2142,
+        "sells_h24": 2227,
+        "pair_age_hours": 9.5
       }
     }
   ]
