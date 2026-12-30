@@ -1,5 +1,5 @@
 {
-  "scanned_at": "2026-12-30 12:44 UTC",
+  "scanned_at": "2026-12-30 12:48 UTC",
   "leads": [
     {
       "name": "Zentra Finance quests",
@@ -69,15 +69,15 @@
       "risk": "HIGH RISK",
       "flags": [
         "pair under 24h old",
-        "already +913% in 24h \u2014 chasing"
+        "already +977% in 24h \u2014 chasing"
       ],
       "metrics": {
-        "liquidity_usd": 63190,
-        "volume_h24": 2248669,
-        "price_change_h24": 913,
-        "buys_h24": 79472,
-        "sells_h24": 42590,
-        "pair_age_hours": 13.3
+        "liquidity_usd": 65336,
+        "volume_h24": 2282926,
+        "price_change_h24": 977,
+        "buys_h24": 79946,
+        "sells_h24": 42885,
+        "pair_age_hours": 13.4
       }
     },
     {
@@ -95,12 +95,12 @@
         "thin liquidity (<$25k)"
       ],
       "metrics": {
-        "liquidity_usd": 24261,
-        "volume_h24": 443160,
-        "price_change_h24": -44,
-        "buys_h24": 7481,
-        "sells_h24": 6005,
-        "pair_age_hours": 32.7
+        "liquidity_usd": 24135,
+        "volume_h24": 442984,
+        "price_change_h24": -44.11,
+        "buys_h24": 7471,
+        "sells_h24": 6003,
+        "pair_age_hours": 32.8
       }
     },
     {
@@ -120,12 +120,12 @@
         "down -56% in 24h"
       ],
       "metrics": {
-        "liquidity_usd": 6260,
-        "volume_h24": 491748,
-        "price_change_h24": -55.66,
-        "buys_h24": 10483,
-        "sells_h24": 10574,
-        "pair_age_hours": 8.2
+        "liquidity_usd": 6197,
+        "volume_h24": 491799,
+        "price_change_h24": -56.42,
+        "buys_h24": 10484,
+        "sells_h24": 10580,
+        "pair_age_hours": 8.3
       }
     },
     {
@@ -200,7 +200,7 @@
         "price_change_h24": -98.24,
         "buys_h24": 80604,
         "sells_h24": 47784,
-        "pair_age_hours": 15.5
+        "pair_age_hours": 15.6
       }
     },
     {
@@ -225,7 +225,7 @@
         "price_change_h24": -90.17,
         "buys_h24": 3399,
         "sells_h24": 3434,
-        "pair_age_hours": 16.3
+        "pair_age_hours": 16.4
       }
     },
     {
