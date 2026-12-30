@@ -1,5 +1,5 @@
 {
-  "scanned_at": "2026-12-30 12:49 UTC",
+  "scanned_at": "2026-12-30 12:50 UTC",
   "leads": [
     {
       "name": "Zentra Finance quests",
@@ -69,14 +69,14 @@
       "risk": "HIGH RISK",
       "flags": [
         "pair under 24h old",
-        "already +442% in 24h \u2014 chasing"
+        "already +430% in 24h \u2014 chasing"
       ],
       "metrics": {
-        "liquidity_usd": 45982,
-        "volume_h24": 2309691,
-        "price_change_h24": 442,
-        "buys_h24": 80172,
-        "sells_h24": 43003,
+        "liquidity_usd": 45455,
+        "volume_h24": 2310500,
+        "price_change_h24": 430,
+        "buys_h24": 80242,
+        "sells_h24": 43025,
         "pair_age_hours": 13.4
       }
     },
