@@ -1,75 +1,5 @@
 [
   {
-    "scanned_at": "2026-12-29 19:47 UTC",
-    "leads": [
-      {
-        "name": "Zentra Finance quests",
-        "score": 80,
-        "risk": "FREE"
-      },
-      {
-        "name": "Polyester testnet",
-        "score": 80,
-        "risk": "FREE"
-      },
-      {
-        "name": "Bullgem mining",
-        "score": 80,
-        "risk": "FREE"
-      },
-      {
-        "name": "Wide Worlds campaigns",
-        "score": 80,
-        "risk": "FREE"
-      },
-      {
-        "name": "RollerCoin free events",
-        "score": 80,
-        "risk": "FREE"
-      },
-      {
-        "name": "$ZOGE \u2014 ZOGE (solana)",
-        "score": 45,
-        "risk": "RISKY"
-      },
-      {
-        "name": "$PCT \u2014 PCT (solana)",
-        "score": 45,
-        "risk": "RISKY"
-      },
-      {
-        "name": "$2027 \u2014 2027 (solana)",
-        "score": 30,
-        "risk": "HIGH RISK"
-      },
-      {
-        "name": "$WOFL \u2014 WOFL (solana)",
-        "score": 22,
-        "risk": "EXTREME RISK"
-      },
-      {
-        "name": "$DEATH \u2014 Live Until Death (solana)",
-        "score": 22,
-        "risk": "EXTREME RISK"
-      },
-      {
-        "name": "$2028 \u2014 2028 (solana)",
-        "score": 22,
-        "risk": "EXTREME RISK"
-      },
-      {
-        "name": "$UNION DUES \u2014 401Crypto (solana)",
-        "score": 15,
-        "risk": "EXTREME RISK"
-      },
-      {
-        "name": "$SI \u2014 Synthetic Intelligence (solana)",
-        "score": 7,
-        "risk": "EXTREME RISK"
-      }
-    ]
-  },
-  {
     "scanned_at": "2026-12-29 20:11 UTC",
     "leads": [
       {
@@ -1331,6 +1261,76 @@
   },
   {
     "scanned_at": "2026-12-30 12:43 UTC",
+    "leads": [
+      {
+        "name": "Zentra Finance quests",
+        "score": 80,
+        "risk": "FREE"
+      },
+      {
+        "name": "Polyester testnet",
+        "score": 80,
+        "risk": "FREE"
+      },
+      {
+        "name": "Bullgem mining",
+        "score": 80,
+        "risk": "FREE"
+      },
+      {
+        "name": "Wide Worlds campaigns",
+        "score": 80,
+        "risk": "FREE"
+      },
+      {
+        "name": "RollerCoin free events",
+        "score": 80,
+        "risk": "FREE"
+      },
+      {
+        "name": "$Claudinator \u2014 The Claude Terminator (solana)",
+        "score": 32,
+        "risk": "HIGH RISK"
+      },
+      {
+        "name": "$FIDEL \u2014 Spoderman Fidel (solana)",
+        "score": 30,
+        "risk": "HIGH RISK"
+      },
+      {
+        "name": "$7M \u2014 7M Before 2027 (solana)",
+        "score": 12,
+        "risk": "EXTREME RISK"
+      },
+      {
+        "name": "$2027 \u2014 Official 2027 coin (solana)",
+        "score": 7,
+        "risk": "EXTREME RISK"
+      },
+      {
+        "name": "$QZEC \u2014 Quantum Zcash (solana)",
+        "score": 7,
+        "risk": "EXTREME RISK"
+      },
+      {
+        "name": "$Max \u2014 Pontifex Maximus (solana)",
+        "score": 7,
+        "risk": "EXTREME RISK"
+      },
+      {
+        "name": "$Wifyear \u2014 Wifyear (solana)",
+        "score": 0,
+        "risk": "EXTREME RISK"
+      },
+      {
+        "name": "$1 \u2014 Number One Coin (solana)",
+        "score": 0,
+        "risk": "EXTREME RISK"
+      }
+    ]
+  },
+  {
+    "scanned_at": "2026-12-30 12:44 UTC",
     "leads": [
       {
         "name": "Zentra Finance quests",
