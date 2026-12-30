@@ -1,5 +1,5 @@
 {
-  "scanned_at": "2026-12-30 12:43 UTC",
+  "scanned_at": "2026-12-30 12:44 UTC",
   "leads": [
     {
       "name": "Zentra Finance quests",
@@ -69,14 +69,14 @@
       "risk": "HIGH RISK",
       "flags": [
         "pair under 24h old",
-        "already +852% in 24h \u2014 chasing"
+        "already +913% in 24h \u2014 chasing"
       ],
       "metrics": {
-        "liquidity_usd": 61243,
-        "volume_h24": 2247506,
-        "price_change_h24": 852,
-        "buys_h24": 79332,
-        "sells_h24": 42518,
+        "liquidity_usd": 63190,
+        "volume_h24": 2248669,
+        "price_change_h24": 913,
+        "buys_h24": 79472,
+        "sells_h24": 42590,
         "pair_age_hours": 13.3
       }
     },
@@ -95,11 +95,11 @@
         "thin liquidity (<$25k)"
       ],
       "metrics": {
-        "liquidity_usd": 24292,
-        "volume_h24": 443316,
-        "price_change_h24": -42.61,
-        "buys_h24": 7489,
-        "sells_h24": 6011,
+        "liquidity_usd": 24261,
+        "volume_h24": 443160,
+        "price_change_h24": -44,
+        "buys_h24": 7481,
+        "sells_h24": 6005,
         "pair_age_hours": 32.7
       }
     },
@@ -120,10 +120,10 @@
         "down -56% in 24h"
       ],
       "metrics": {
-        "liquidity_usd": 6210,
-        "volume_h24": 491743,
-        "price_change_h24": -56.27,
-        "buys_h24": 10482,
+        "liquidity_usd": 6260,
+        "volume_h24": 491748,
+        "price_change_h24": -55.66,
+        "buys_h24": 10483,
         "sells_h24": 10574,
         "pair_age_hours": 8.2
       }
@@ -175,7 +175,7 @@
         "price_change_h24": -98.52,
         "buys_h24": 77775,
         "sells_h24": 54681,
-        "pair_age_hours": 15.4
+        "pair_age_hours": 15.5
       }
     },
     {
