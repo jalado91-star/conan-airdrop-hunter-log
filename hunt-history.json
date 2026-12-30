@@ -1258,5 +1258,75 @@
         "risk": "EXTREME RISK"
       }
     ]
+  },
+  {
+    "scanned_at": "2026-12-30 03:40 UTC",
+    "leads": [
+      {
+        "name": "Zentra Finance quests",
+        "score": 80,
+        "risk": "FREE"
+      },
+      {
+        "name": "Polyester testnet",
+        "score": 80,
+        "risk": "FREE"
+      },
+      {
+        "name": "Bullgem mining",
+        "score": 80,
+        "risk": "FREE"
+      },
+      {
+        "name": "Wide Worlds campaigns",
+        "score": 80,
+        "risk": "FREE"
+      },
+      {
+        "name": "RollerCoin free events",
+        "score": 80,
+        "risk": "FREE"
+      },
+      {
+        "name": "$2027 \u2014 Official 2027 coin (solana)",
+        "score": 47,
+        "risk": "RISKY"
+      },
+      {
+        "name": "$Claudinator \u2014 The Claude Terminator (solana)",
+        "score": 32,
+        "risk": "HIGH RISK"
+      },
+      {
+        "name": "$QZEC \u2014 Quantum Zcash (solana)",
+        "score": 32,
+        "risk": "HIGH RISK"
+      },
+      {
+        "name": "$Max \u2014 Pontifex Maximus (solana)",
+        "score": 32,
+        "risk": "HIGH RISK"
+      },
+      {
+        "name": "$WOFL \u2014 WOFL (solana)",
+        "score": 32,
+        "risk": "HIGH RISK"
+      },
+      {
+        "name": "$SI \u2014 Synthetic Intelligence (solana)",
+        "score": 7,
+        "risk": "EXTREME RISK"
+      },
+      {
+        "name": "$Wifyear \u2014 Wifyear (solana)",
+        "score": 0,
+        "risk": "EXTREME RISK"
+      },
+      {
+        "name": "$1 \u2014 Number One Coin (solana)",
+        "score": 0,
+        "risk": "EXTREME RISK"
+      }
+    ]
   }
 ]
