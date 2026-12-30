@@ -1,5 +1,5 @@
 {
-  "scanned_at": "2026-12-30 03:46 UTC",
+  "scanned_at": "2026-12-30 03:47 UTC",
   "leads": [
     {
       "name": "Zentra Finance quests",
@@ -64,11 +64,11 @@
         "pair under 24h old"
       ],
       "metrics": {
-        "liquidity_usd": 28387,
-        "volume_h24": 1278163,
+        "liquidity_usd": 28373,
+        "volume_h24": 1278203,
         "price_change_h24": 168,
-        "buys_h24": 114407,
-        "sells_h24": 12352,
+        "buys_h24": 114505,
+        "sells_h24": 12357,
         "pair_age_hours": 6.6
       }
     },
@@ -83,14 +83,14 @@
       "risk": "HIGH RISK",
       "flags": [
         "pair under 24h old",
-        "already +896% in 24h \u2014 chasing"
+        "already +941% in 24h \u2014 chasing"
       ],
       "metrics": {
-        "liquidity_usd": 60747,
-        "volume_h24": 1502734,
-        "price_change_h24": 896,
-        "buys_h24": 26847,
-        "sells_h24": 13139,
+        "liquidity_usd": 62130,
+        "volume_h24": 1503285,
+        "price_change_h24": 941,
+        "buys_h24": 26890,
+        "sells_h24": 13160,
         "pair_age_hours": 4.4
       }
     },
@@ -105,14 +105,14 @@
       "risk": "HIGH RISK",
       "flags": [
         "pair under 24h old",
-        "already +1221% in 24h \u2014 chasing"
+        "already +1232% in 24h \u2014 chasing"
       ],
       "metrics": {
-        "liquidity_usd": 69951,
-        "volume_h24": 1391310,
-        "price_change_h24": 1221,
-        "buys_h24": 66634,
-        "sells_h24": 36224,
+        "liquidity_usd": 70255,
+        "volume_h24": 1392012,
+        "price_change_h24": 1232,
+        "buys_h24": 66721,
+        "sells_h24": 36286,
         "pair_age_hours": 6.5
       }
     },
@@ -130,11 +130,11 @@
         "already +1863% in 24h \u2014 chasing"
       ],
       "metrics": {
-        "liquidity_usd": 85748,
-        "volume_h24": 1456147,
+        "liquidity_usd": 85752,
+        "volume_h24": 1456435,
         "price_change_h24": 1863,
-        "buys_h24": 66889,
-        "sells_h24": 32314,
+        "buys_h24": 66961,
+        "sells_h24": 32347,
         "pair_age_hours": 6.6
       }
     },
@@ -149,15 +149,15 @@
       "risk": "HIGH RISK",
       "flags": [
         "pair under 24h old",
-        "already +534% in 24h \u2014 chasing"
+        "already +504% in 24h \u2014 chasing"
       ],
       "metrics": {
-        "liquidity_usd": 29577,
-        "volume_h24": 628604,
-        "price_change_h24": 534,
+        "liquidity_usd": 28885,
+        "volume_h24": 628948,
+        "price_change_h24": 504,
         "buys_h24": 4683,
-        "sells_h24": 4533,
-        "pair_age_hours": 13.2
+        "sells_h24": 4540,
+        "pair_age_hours": 13.3
       }
     },
     {
@@ -175,11 +175,11 @@
       ],
       "metrics": {
         "liquidity_usd": 1548,
-        "volume_h24": 1094318,
-        "price_change_h24": -99.46,
-        "buys_h24": 97003,
-        "sells_h24": 66718,
-        "pair_age_hours": 24.0
+        "volume_h24": 1072997,
+        "price_change_h24": -99.49,
+        "buys_h24": 96919,
+        "sells_h24": 66645,
+        "pair_age_hours": 24.1
       }
     },
     {
@@ -202,7 +202,7 @@
         "price_change_h24": -90.13,
         "buys_h24": 3398,
         "sells_h24": 3426,
-        "pair_age_hours": 7.3
+        "pair_age_hours": 7.4
       }
     },
     {
@@ -216,15 +216,15 @@
       "risk": "EXTREME RISK",
       "flags": [
         "liquidity under $5k \u2014 one sell can nuke it",
-        "pair under 1h old",
-        "down -85% in 24h"
+        "pair under 24h old",
+        "down -86% in 24h"
       ],
       "metrics": {
-        "liquidity_usd": 2853,
-        "volume_h24": 75614,
-        "price_change_h24": -85.43,
+        "liquidity_usd": 2825,
+        "volume_h24": 75641,
+        "price_change_h24": -85.64,
         "buys_h24": 2065,
-        "sells_h24": 2120,
+        "sells_h24": 2121,
         "pair_age_hours": 1.0
       }
     }
