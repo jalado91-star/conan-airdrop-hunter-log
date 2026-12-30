@@ -1,5 +1,5 @@
 {
-  "scanned_at": "2026-12-30 13:02 UTC",
+  "scanned_at": "2026-12-30 13:06 UTC",
   "leads": [
     {
       "name": "Zentra Finance quests",
@@ -57,6 +57,27 @@
       "risk": "FREE"
     },
     {
+      "name": "$FIDEL \u2014 Spoderman Fidel (solana)",
+      "url": "https://dexscreener.com/solana/4dquatikwvkpqvm6rnsaz6wuccxs6tlgdhsynguupump",
+      "kind": "meme watch",
+      "cost": "paid/risky",
+      "note": "Spoderman Fidel mogged by USA",
+      "source": "dexscreener boosts",
+      "banner_img": "https://cdn.dexscreener.com/cms/images/2FCzh9v5HGGfVTy8?width=1500&height=500&quality=95&format=auto",
+      "logo_img": "https://cdn.dexscreener.com/cms/images/7OWXmZ_choFh5xFq?width=800&height=800&quality=95&format=auto",
+      "score": 45,
+      "risk": "RISKY",
+      "flags": [],
+      "metrics": {
+        "liquidity_usd": 25018,
+        "volume_h24": 435030,
+        "price_change_h24": -48.9,
+        "buys_h24": 7428,
+        "sells_h24": 5925,
+        "pair_age_hours": 33.0
+      }
+    },
+    {
       "name": "$Claudinator \u2014 The Claude Terminator (solana)",
       "url": "https://dexscreener.com/solana/ggubqzljshoknwj8btqftg5chks8em5dd8gjb1rzpump",
       "kind": "meme watch",
@@ -69,38 +90,15 @@
       "risk": "HIGH RISK",
       "flags": [
         "pair under 24h old",
-        "already +430% in 24h \u2014 chasing"
+        "already +389% in 24h \u2014 chasing"
       ],
       "metrics": {
-        "liquidity_usd": 45386,
-        "volume_h24": 2322587,
-        "price_change_h24": 430,
-        "buys_h24": 81484,
-        "sells_h24": 43853,
-        "pair_age_hours": 13.6
-      }
-    },
-    {
-      "name": "$FIDEL \u2014 Spoderman Fidel (solana)",
-      "url": "https://dexscreener.com/solana/4dquatikwvkpqvm6rnsaz6wuccxs6tlgdhsynguupump",
-      "kind": "meme watch",
-      "cost": "paid/risky",
-      "note": "Spoderman Fidel mogged by USA",
-      "source": "dexscreener boosts",
-      "banner_img": "https://cdn.dexscreener.com/cms/images/2FCzh9v5HGGfVTy8?width=1500&height=500&quality=95&format=auto",
-      "logo_img": "https://cdn.dexscreener.com/cms/images/7OWXmZ_choFh5xFq?width=800&height=800&quality=95&format=auto",
-      "score": 30,
-      "risk": "HIGH RISK",
-      "flags": [
-        "thin liquidity (<$25k)"
-      ],
-      "metrics": {
-        "liquidity_usd": 24026,
-        "volume_h24": 435377,
-        "price_change_h24": -49.35,
-        "buys_h24": 7414,
-        "sells_h24": 5932,
-        "pair_age_hours": 33.0
+        "liquidity_usd": 43530,
+        "volume_h24": 2337792,
+        "price_change_h24": 389,
+        "buys_h24": 81903,
+        "sells_h24": 44064,
+        "pair_age_hours": 13.7
       }
     },
     {
@@ -117,15 +115,15 @@
       "flags": [
         "thin liquidity (<$25k)",
         "pair under 24h old",
-        "down -58% in 24h"
+        "down -61% in 24h"
       ],
       "metrics": {
-        "liquidity_usd": 6084,
-        "volume_h24": 491916,
-        "price_change_h24": -57.76,
-        "buys_h24": 10488,
-        "sells_h24": 10588,
-        "pair_age_hours": 8.5
+        "liquidity_usd": 5813,
+        "volume_h24": 492099,
+        "price_change_h24": -60.86,
+        "buys_h24": 10491,
+        "sells_h24": 10591,
+        "pair_age_hours": 8.6
       }
     },
     {
@@ -195,12 +193,12 @@
         "down -98% in 24h"
       ],
       "metrics": {
-        "liquidity_usd": 1638,
-        "volume_h24": 1927962,
-        "price_change_h24": -98.24,
+        "liquidity_usd": 1623,
+        "volume_h24": 1927963,
+        "price_change_h24": -98.26,
         "buys_h24": 80604,
-        "sells_h24": 47784,
-        "pair_age_hours": 15.8
+        "sells_h24": 47785,
+        "pair_age_hours": 15.9
       }
     },
     {
@@ -225,7 +223,7 @@
         "price_change_h24": -90.17,
         "buys_h24": 3399,
         "sells_h24": 3434,
-        "pair_age_hours": 16.6
+        "pair_age_hours": 16.7
       }
     },
     {
@@ -245,11 +243,11 @@
         "down -90% in 24h"
       ],
       "metrics": {
-        "liquidity_usd": 2164,
-        "volume_h24": 79525,
-        "price_change_h24": -90.2,
+        "liquidity_usd": 2153,
+        "volume_h24": 79535,
+        "price_change_h24": -90.26,
         "buys_h24": 2142,
-        "sells_h24": 2229,
+        "sells_h24": 2230,
         "pair_age_hours": 10.3
       }
     }
