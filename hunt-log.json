@@ -1,5 +1,5 @@
 {
-  "scanned_at": "2026-12-30 13:07 UTC",
+  "scanned_at": "2026-12-30 13:09 UTC",
   "leads": [
     {
       "name": "Zentra Finance quests",
@@ -57,6 +57,29 @@
       "risk": "FREE"
     },
     {
+      "name": "$FIDEL \u2014 Spoderman Fidel (solana)",
+      "url": "https://dexscreener.com/solana/4dquatikwvkpqvm6rnsaz6wuccxs6tlgdhsynguupump",
+      "kind": "meme watch",
+      "cost": "paid/risky",
+      "note": "Spoderman Fidel mogged by USA",
+      "source": "dexscreener boosts",
+      "banner_img": "https://cdn.dexscreener.com/cms/images/2FCzh9v5HGGfVTy8?width=1500&height=500&quality=95&format=auto",
+      "logo_img": "https://cdn.dexscreener.com/cms/images/7OWXmZ_choFh5xFq?width=800&height=800&quality=95&format=auto",
+      "score": 35,
+      "risk": "HIGH RISK",
+      "flags": [
+        "down -52% in 24h"
+      ],
+      "metrics": {
+        "liquidity_usd": 25045,
+        "volume_h24": 434189,
+        "price_change_h24": -51.98,
+        "buys_h24": 7410,
+        "sells_h24": 5915,
+        "pair_age_hours": 33.1
+      }
+    },
+    {
       "name": "$Claudinator \u2014 The Claude Terminator (solana)",
       "url": "https://dexscreener.com/solana/ggubqzljshoknwj8btqftg5chks8em5dd8gjb1rzpump",
       "kind": "meme watch",
@@ -69,38 +92,15 @@
       "risk": "HIGH RISK",
       "flags": [
         "pair under 24h old",
-        "already +385% in 24h \u2014 chasing"
+        "already +417% in 24h \u2014 chasing"
       ],
       "metrics": {
-        "liquidity_usd": 43330,
-        "volume_h24": 2338501,
-        "price_change_h24": 385,
-        "buys_h24": 82045,
-        "sells_h24": 44119,
+        "liquidity_usd": 44817,
+        "volume_h24": 2340521,
+        "price_change_h24": 417,
+        "buys_h24": 82358,
+        "sells_h24": 44291,
         "pair_age_hours": 13.7
-      }
-    },
-    {
-      "name": "$FIDEL \u2014 Spoderman Fidel (solana)",
-      "url": "https://dexscreener.com/solana/4dquatikwvkpqvm6rnsaz6wuccxs6tlgdhsynguupump",
-      "kind": "meme watch",
-      "cost": "paid/risky",
-      "note": "Spoderman Fidel mogged by USA",
-      "source": "dexscreener boosts",
-      "banner_img": "https://cdn.dexscreener.com/cms/images/2FCzh9v5HGGfVTy8?width=1500&height=500&quality=95&format=auto",
-      "logo_img": "https://cdn.dexscreener.com/cms/images/7OWXmZ_choFh5xFq?width=800&height=800&quality=95&format=auto",
-      "score": 30,
-      "risk": "HIGH RISK",
-      "flags": [
-        "thin liquidity (<$25k)"
-      ],
-      "metrics": {
-        "liquidity_usd": 24649,
-        "volume_h24": 434857,
-        "price_change_h24": -47.88,
-        "buys_h24": 7425,
-        "sells_h24": 5925,
-        "pair_age_hours": 33.1
       }
     },
     {
@@ -117,15 +117,15 @@
       "flags": [
         "thin liquidity (<$25k)",
         "pair under 24h old",
-        "down -61% in 24h"
+        "down -59% in 24h"
       ],
       "metrics": {
-        "liquidity_usd": 5826,
-        "volume_h24": 492100,
-        "price_change_h24": -60.71,
-        "buys_h24": 10492,
-        "sells_h24": 10591,
-        "pair_age_hours": 8.6
+        "liquidity_usd": 5949,
+        "volume_h24": 492197,
+        "price_change_h24": -59.31,
+        "buys_h24": 10493,
+        "sells_h24": 10592,
+        "pair_age_hours": 8.7
       }
     },
     {
@@ -175,7 +175,7 @@
         "price_change_h24": -98.52,
         "buys_h24": 77775,
         "sells_h24": 54681,
-        "pair_age_hours": 15.8
+        "pair_age_hours": 15.9
       }
     },
     {
@@ -200,7 +200,7 @@
         "price_change_h24": -98.26,
         "buys_h24": 80604,
         "sells_h24": 47785,
-        "pair_age_hours": 15.9
+        "pair_age_hours": 16.0
       }
     },
     {
