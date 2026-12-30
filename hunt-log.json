@@ -1,5 +1,5 @@
 {
-  "scanned_at": "2026-12-30 12:51 UTC",
+  "scanned_at": "2026-12-30 12:52 UTC",
   "leads": [
     {
       "name": "Zentra Finance quests",
@@ -69,15 +69,15 @@
       "risk": "HIGH RISK",
       "flags": [
         "pair under 24h old",
-        "already +464% in 24h \u2014 chasing"
+        "already +456% in 24h \u2014 chasing"
       ],
       "metrics": {
-        "liquidity_usd": 46942,
-        "volume_h24": 2312961,
-        "price_change_h24": 464,
-        "buys_h24": 80437,
-        "sells_h24": 43137,
-        "pair_age_hours": 13.4
+        "liquidity_usd": 46624,
+        "volume_h24": 2313289,
+        "price_change_h24": 456,
+        "buys_h24": 80487,
+        "sells_h24": 43187,
+        "pair_age_hours": 13.5
       }
     },
     {
@@ -95,10 +95,10 @@
         "thin liquidity (<$25k)"
       ],
       "metrics": {
-        "liquidity_usd": 24132,
-        "volume_h24": 442986,
-        "price_change_h24": -46.71,
-        "buys_h24": 7461,
+        "liquidity_usd": 23936,
+        "volume_h24": 442935,
+        "price_change_h24": -46.1,
+        "buys_h24": 7458,
         "sells_h24": 6003,
         "pair_age_hours": 32.8
       }
@@ -145,10 +145,10 @@
         "down -98% in 24h"
       ],
       "metrics": {
-        "liquidity_usd": 1747,
-        "volume_h24": 1432977,
-        "price_change_h24": -97.66,
-        "buys_h24": 128490,
+        "liquidity_usd": 1750,
+        "volume_h24": 1432979,
+        "price_change_h24": -97.65,
+        "buys_h24": 128491,
         "sells_h24": 31561,
         "pair_age_hours": 15.7
       }
@@ -200,7 +200,7 @@
         "price_change_h24": -98.24,
         "buys_h24": 80604,
         "sells_h24": 47784,
-        "pair_age_hours": 15.6
+        "pair_age_hours": 15.7
       }
     },
     {
@@ -245,11 +245,11 @@
         "down -90% in 24h"
       ],
       "metrics": {
-        "liquidity_usd": 2166,
-        "volume_h24": 79523,
-        "price_change_h24": -90.18,
+        "liquidity_usd": 2165,
+        "volume_h24": 79525,
+        "price_change_h24": -90.19,
         "buys_h24": 2142,
-        "sells_h24": 2227,
+        "sells_h24": 2228,
         "pair_age_hours": 10.1
       }
     }
