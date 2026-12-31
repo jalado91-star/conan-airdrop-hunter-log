@@ -1,5 +1,5 @@
 {
-  "scanned_at": "2026-12-31 05:24 UTC",
+  "scanned_at": "2026-12-31 05:27 UTC",
   "leads": [
     {
       "name": "Zentra Finance quests",
@@ -69,12 +69,33 @@
       "risk": "WATCH",
       "flags": [],
       "metrics": {
-        "liquidity_usd": 121006,
-        "volume_h24": 104355,
-        "price_change_h24": 34.37,
-        "buys_h24": 26111,
-        "sells_h24": 7925,
+        "liquidity_usd": 120728,
+        "volume_h24": 104030,
+        "price_change_h24": 30.79,
+        "buys_h24": 26084,
+        "sells_h24": 7920,
         "pair_age_hours": 558.9
+      }
+    },
+    {
+      "name": "$mimbo \u2014 mimbo (solana)",
+      "url": "https://dexscreener.com/solana/4rhdzksmilc7lr9t1uxim9bmfhz7d5y4wnmwe67zpump",
+      "kind": "meme watch",
+      "cost": "paid/risky",
+      "note": "4rHDzksmiLC7Lr9T1uxim9bmFHz7d5Y4wNMWe67zpump",
+      "source": "dexscreener boosts",
+      "banner_img": "https://cdn.dexscreener.com/cms/images/U-zTWLjjDhenT3LK?width=1500&height=500&quality=95&format=auto",
+      "logo_img": "https://cdn.dexscreener.com/cms/images/L5Gi6q6OJhvwvDQK?width=800&height=800&quality=95&format=auto",
+      "score": 55,
+      "risk": "RISKY",
+      "flags": [],
+      "metrics": {
+        "liquidity_usd": 25426,
+        "volume_h24": 768765,
+        "price_change_h24": 67.48,
+        "buys_h24": 9519,
+        "sells_h24": 10292,
+        "pair_age_hours": 32.9
       }
     },
     {
@@ -90,35 +111,12 @@
       "risk": "RISKY",
       "flags": [],
       "metrics": {
-        "liquidity_usd": 37158,
-        "volume_h24": 58445,
-        "price_change_h24": 55.97,
+        "liquidity_usd": 36846,
+        "volume_h24": 58493,
+        "price_change_h24": 53.16,
         "buys_h24": 33596,
-        "sells_h24": 9462,
+        "sells_h24": 9459,
         "pair_age_hours": 100.5
-      }
-    },
-    {
-      "name": "$mimbo \u2014 mimbo (solana)",
-      "url": "https://dexscreener.com/solana/4rhdzksmilc7lr9t1uxim9bmfhz7d5y4wnmwe67zpump",
-      "kind": "meme watch",
-      "cost": "paid/risky",
-      "note": "4rHDzksmiLC7Lr9T1uxim9bmFHz7d5Y4wNMWe67zpump",
-      "source": "dexscreener boosts",
-      "banner_img": "https://cdn.dexscreener.com/cms/images/U-zTWLjjDhenT3LK?width=1500&height=500&quality=95&format=auto",
-      "logo_img": "https://cdn.dexscreener.com/cms/images/L5Gi6q6OJhvwvDQK?width=800&height=800&quality=95&format=auto",
-      "score": 40,
-      "risk": "HIGH RISK",
-      "flags": [
-        "thin liquidity (<$25k)"
-      ],
-      "metrics": {
-        "liquidity_usd": 24746,
-        "volume_h24": 768465,
-        "price_change_h24": 63.33,
-        "buys_h24": 9513,
-        "sells_h24": 10287,
-        "pair_age_hours": 32.9
       }
     },
     {
@@ -136,11 +134,11 @@
         "thin liquidity (<$25k)"
       ],
       "metrics": {
-        "liquidity_usd": 17961,
-        "volume_h24": 156855,
-        "price_change_h24": -19.69,
-        "buys_h24": 3446,
-        "sells_h24": 2570,
+        "liquidity_usd": 18345,
+        "volume_h24": 156984,
+        "price_change_h24": -13.64,
+        "buys_h24": 3447,
+        "sells_h24": 2569,
         "pair_age_hours": 49.4
       }
     },
@@ -160,12 +158,36 @@
         "pair under 24h old"
       ],
       "metrics": {
-        "liquidity_usd": 11413,
-        "volume_h24": 391973,
-        "price_change_h24": 34.62,
-        "buys_h24": 11375,
-        "sells_h24": 7706,
+        "liquidity_usd": 11190,
+        "volume_h24": 392292,
+        "price_change_h24": 29.93,
+        "buys_h24": 11378,
+        "sells_h24": 7710,
         "pair_age_hours": 8.5
+      }
+    },
+    {
+      "name": "$SOLICUP \u2014 SOLICUP (solana)",
+      "url": "https://dexscreener.com/solana/6izwerbkky5jvwtkbbkgjgtyexthsgrmk3ejhtnapump",
+      "kind": "meme watch",
+      "cost": "paid/risky",
+      "note": "A tiny glass character living life carefully, one step at a time!",
+      "source": "dexscreener boosts",
+      "banner_img": "https://cdn.dexscreener.com/cms/images/mr2WQNm_Fl0RiVWR?width=1500&height=500&quality=95&format=auto",
+      "logo_img": "https://cdn.dexscreener.com/cms/images/8kWS9QRGffZhR2SM?width=800&height=800&quality=95&format=auto",
+      "score": 22,
+      "risk": "EXTREME RISK",
+      "flags": [
+        "pair under 24h old",
+        "already +543% in 24h \u2014 chasing"
+      ],
+      "metrics": {
+        "liquidity_usd": 26635,
+        "volume_h24": 480678,
+        "price_change_h24": 543,
+        "buys_h24": 7626,
+        "sells_h24": 6549,
+        "pair_age_hours": 2.2
       }
     },
     {
@@ -190,32 +212,7 @@
         "price_change_h24": 3.83,
         "buys_h24": 72,
         "sells_h24": 84,
-        "pair_age_hours": 6.6
-      }
-    },
-    {
-      "name": "$SOLICUP \u2014 SOLICUP (solana)",
-      "url": "https://dexscreener.com/solana/6izwerbkky5jvwtkbbkgjgtyexthsgrmk3ejhtnapump",
-      "kind": "meme watch",
-      "cost": "paid/risky",
-      "note": "A tiny glass character living life carefully, one step at a time!",
-      "source": "dexscreener boosts",
-      "banner_img": "https://cdn.dexscreener.com/cms/images/mr2WQNm_Fl0RiVWR?width=1500&height=500&quality=95&format=auto",
-      "logo_img": "https://cdn.dexscreener.com/cms/images/8kWS9QRGffZhR2SM?width=800&height=800&quality=95&format=auto",
-      "score": 7,
-      "risk": "EXTREME RISK",
-      "flags": [
-        "thin liquidity (<$25k)",
-        "pair under 24h old",
-        "already +309% in 24h \u2014 chasing"
-      ],
-      "metrics": {
-        "liquidity_usd": 21006,
-        "volume_h24": 462459,
-        "price_change_h24": 309,
-        "buys_h24": 7436,
-        "sells_h24": 6429,
-        "pair_age_hours": 2.1
+        "pair_age_hours": 6.7
       }
     },
     {
