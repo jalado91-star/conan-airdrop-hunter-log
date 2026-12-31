@@ -1,5 +1,5 @@
 {
-  "scanned_at": "2026-12-30 13:09 UTC",
+  "scanned_at": "2026-12-31 05:24 UTC",
   "leads": [
     {
       "name": "Zentra Finance quests",
@@ -57,6 +57,71 @@
       "risk": "FREE"
     },
     {
+      "name": "$ZOGE \u2014 ZOGE (solana)",
+      "url": "https://dexscreener.com/solana/61zexsqwkqdbsbdjkpyya4ufhgvctdctazz34iyuf4a4",
+      "kind": "meme watch",
+      "cost": "paid/risky",
+      "note": "$Doge went public. $Zoge went private.\nHold $Zoge. Earn $Zec.",
+      "source": "dexscreener boosts",
+      "banner_img": "https://cdn.dexscreener.com/cms/images/L6bPPsgDVrhMiaoF?width=1500&height=500&quality=95&format=auto",
+      "logo_img": "https://cdn.dexscreener.com/cms/images/2V5HYmGPrCbpL7h0?width=800&height=800&quality=95&format=auto",
+      "score": 65,
+      "risk": "WATCH",
+      "flags": [],
+      "metrics": {
+        "liquidity_usd": 121006,
+        "volume_h24": 104355,
+        "price_change_h24": 34.37,
+        "buys_h24": 26111,
+        "sells_h24": 7925,
+        "pair_age_hours": 558.9
+      }
+    },
+    {
+      "name": "$BABYZOGE \u2014 Baby Zoge (solana)",
+      "url": "https://dexscreener.com/solana/7jfeetqdvatg3wq561gkrj5fvw1acrhj1vzeoe1dpump",
+      "kind": "meme watch",
+      "cost": "paid/risky",
+      "note": "Small paws. Big rewards. \ud83d\udc3e Hold $BABYZOGE. Earn $ZEC. Privacy meets meme power.",
+      "source": "dexscreener boosts",
+      "banner_img": "https://cdn.dexscreener.com/cms/images/3CZVfsU7c3ttRZb4?width=1500&height=500&quality=95&format=auto",
+      "logo_img": "https://cdn.dexscreener.com/cms/images/nqLLR49lmD_1GeB4?width=800&height=800&quality=95&format=auto",
+      "score": 45,
+      "risk": "RISKY",
+      "flags": [],
+      "metrics": {
+        "liquidity_usd": 37158,
+        "volume_h24": 58445,
+        "price_change_h24": 55.97,
+        "buys_h24": 33596,
+        "sells_h24": 9462,
+        "pair_age_hours": 100.5
+      }
+    },
+    {
+      "name": "$mimbo \u2014 mimbo (solana)",
+      "url": "https://dexscreener.com/solana/4rhdzksmilc7lr9t1uxim9bmfhz7d5y4wnmwe67zpump",
+      "kind": "meme watch",
+      "cost": "paid/risky",
+      "note": "4rHDzksmiLC7Lr9T1uxim9bmFHz7d5Y4wNMWe67zpump",
+      "source": "dexscreener boosts",
+      "banner_img": "https://cdn.dexscreener.com/cms/images/U-zTWLjjDhenT3LK?width=1500&height=500&quality=95&format=auto",
+      "logo_img": "https://cdn.dexscreener.com/cms/images/L5Gi6q6OJhvwvDQK?width=800&height=800&quality=95&format=auto",
+      "score": 40,
+      "risk": "HIGH RISK",
+      "flags": [
+        "thin liquidity (<$25k)"
+      ],
+      "metrics": {
+        "liquidity_usd": 24746,
+        "volume_h24": 768465,
+        "price_change_h24": 63.33,
+        "buys_h24": 9513,
+        "sells_h24": 10287,
+        "pair_age_hours": 32.9
+      }
+    },
+    {
       "name": "$FIDEL \u2014 Spoderman Fidel (solana)",
       "url": "https://dexscreener.com/solana/4dquatikwvkpqvm6rnsaz6wuccxs6tlgdhsynguupump",
       "kind": "meme watch",
@@ -65,192 +130,117 @@
       "source": "dexscreener boosts",
       "banner_img": "https://cdn.dexscreener.com/cms/images/2FCzh9v5HGGfVTy8?width=1500&height=500&quality=95&format=auto",
       "logo_img": "https://cdn.dexscreener.com/cms/images/7OWXmZ_choFh5xFq?width=800&height=800&quality=95&format=auto",
-      "score": 35,
+      "score": 30,
       "risk": "HIGH RISK",
       "flags": [
-        "down -52% in 24h"
+        "thin liquidity (<$25k)"
       ],
       "metrics": {
-        "liquidity_usd": 25045,
-        "volume_h24": 434189,
-        "price_change_h24": -51.98,
-        "buys_h24": 7410,
-        "sells_h24": 5915,
-        "pair_age_hours": 33.1
+        "liquidity_usd": 17961,
+        "volume_h24": 156855,
+        "price_change_h24": -19.69,
+        "buys_h24": 3446,
+        "sells_h24": 2570,
+        "pair_age_hours": 49.3
       }
     },
     {
-      "name": "$Claudinator \u2014 The Claude Terminator (solana)",
-      "url": "https://dexscreener.com/solana/ggubqzljshoknwj8btqftg5chks8em5dd8gjb1rzpump",
+      "name": "$WIFYEAR \u2014 Wifyear (solana)",
+      "url": "https://dexscreener.com/solana/ffggrpgrwcyrrj4nuyugmqvum7zhcvzgtzokrrpqpump",
       "kind": "meme watch",
       "cost": "paid/risky",
-      "note": "Anthropic is helping humanity meanwhile the Claude turned into Claudinator",
+      "note": "Hear me out...\n\nWIF did billions.\n\nNow imagine bringing that same energy into the New Year's meta.\n\nIntroducing WifYear \n\nNew Year's is righ",
       "source": "dexscreener boosts",
-      "banner_img": "https://cdn.dexscreener.com/cms/images/ottrkHk6Szt0pfU9?width=1500&height=500&quality=95&format=auto",
-      "logo_img": "https://cdn.dexscreener.com/cms/images/NxdELMd03vThqbai?width=800&height=800&quality=95&format=auto",
-      "score": 32,
-      "risk": "HIGH RISK",
+      "banner_img": "https://cdn.dexscreener.com/cms/images/KOMAOCfJTHb3s2di?width=1500&height=500&quality=95&format=auto",
+      "logo_img": "https://cdn.dexscreener.com/cms/images/Qkm8OH-OKxuEoEZr?width=800&height=800&quality=95&format=auto",
+      "score": 22,
+      "risk": "EXTREME RISK",
       "flags": [
-        "pair under 24h old",
-        "already +417% in 24h \u2014 chasing"
+        "thin liquidity (<$25k)",
+        "pair under 24h old"
       ],
       "metrics": {
-        "liquidity_usd": 44817,
-        "volume_h24": 2340521,
-        "price_change_h24": 417,
-        "buys_h24": 82358,
-        "sells_h24": 44291,
-        "pair_age_hours": 13.7
+        "liquidity_usd": 11413,
+        "volume_h24": 391973,
+        "price_change_h24": 34.62,
+        "buys_h24": 11375,
+        "sells_h24": 7706,
+        "pair_age_hours": 8.5
       }
     },
     {
-      "name": "$7M \u2014 7M Before 2027 (solana)",
-      "url": "https://dexscreener.com/solana/6f4chaj5uuhp4ffsghwgzxvsslumau51np2khjgxpump",
+      "name": "$FAB \u2014 fabwars.xyz (ink)",
+      "url": "https://dexscreener.com/ink/0x12c9f63300e46ac1f372dfc6eb589405a5d989dc",
       "kind": "meme watch",
       "cost": "paid/risky",
-      "note": "7M before 2027. \n\nOne goal. One deadline. One community.\n\nGoing live until New years to help push\n\nWe have done it before. Now lets do it ag",
+      "note": "FABWARS is an onchain mining game on Ink.\n\nBuild a power plant and a fab for $20, fill it with GPUs and mine $FAB. Every 6 hours, 60,000 new",
       "source": "dexscreener boosts",
-      "banner_img": "https://cdn.dexscreener.com/cms/images/U-CLDiiGDCIBkPHq?width=1500&height=500&quality=95&format=auto",
-      "logo_img": "https://cdn.dexscreener.com/cms/images/3zwfOOxgzDbxWiYU?width=800&height=800&quality=95&format=auto",
+      "banner_img": "https://cdn.dexscreener.com/cms/images/I-vtC0CSgR5Pvd4Z?width=1500&height=500&quality=95&format=auto",
+      "logo_img": "https://cdn.dexscreener.com/cms/images/h62gG4zZoFEA0LzX?width=800&height=800&quality=95&format=auto",
       "score": 12,
       "risk": "EXTREME RISK",
       "flags": [
         "thin liquidity (<$25k)",
-        "pair under 24h old",
-        "down -59% in 24h"
+        "low 24h volume",
+        "pair under 24h old"
       ],
       "metrics": {
-        "liquidity_usd": 5949,
-        "volume_h24": 492197,
-        "price_change_h24": -59.31,
-        "buys_h24": 10493,
-        "sells_h24": 10592,
-        "pair_age_hours": 8.7
+        "liquidity_usd": 20410,
+        "volume_h24": 9639,
+        "price_change_h24": 3.83,
+        "buys_h24": 72,
+        "sells_h24": 84,
+        "pair_age_hours": 6.6
       }
     },
     {
-      "name": "$2027 \u2014 Official 2027 coin (solana)",
-      "url": "https://dexscreener.com/solana/guxxtlxzx4wdjjgja2mtjayjdvaduudvrqhahtmkpump",
+      "name": "$SOLICUP \u2014 SOLICUP (solana)",
+      "url": "https://dexscreener.com/solana/6izwerbkky5jvwtkbbkgjgtyexthsgrmk3ejhtnapump",
       "kind": "meme watch",
       "cost": "paid/risky",
-      "note": "2027 is coming soon",
+      "note": "A tiny glass character living life carefully, one step at a time!",
       "source": "dexscreener boosts",
-      "banner_img": "https://cdn.dexscreener.com/cms/images/S4Z86FgjBToVRt56?width=1500&height=500&quality=95&format=auto",
-      "logo_img": "https://cdn.dexscreener.com/cms/images/-G_91fMJa5l0vrms?width=800&height=800&quality=95&format=auto",
+      "banner_img": "https://cdn.dexscreener.com/cms/images/mr2WQNm_Fl0RiVWR?width=1500&height=500&quality=95&format=auto",
+      "logo_img": "https://cdn.dexscreener.com/cms/images/8kWS9QRGffZhR2SM?width=800&height=800&quality=95&format=auto",
       "score": 7,
       "risk": "EXTREME RISK",
       "flags": [
-        "liquidity under $5k \u2014 one sell can nuke it",
+        "thin liquidity (<$25k)",
         "pair under 24h old",
-        "down -98% in 24h"
+        "already +309% in 24h \u2014 chasing"
       ],
       "metrics": {
-        "liquidity_usd": 1762,
-        "volume_h24": 1432990,
-        "price_change_h24": -97.63,
-        "buys_h24": 128492,
-        "sells_h24": 31561,
-        "pair_age_hours": 16.0
+        "liquidity_usd": 21006,
+        "volume_h24": 462459,
+        "price_change_h24": 309,
+        "buys_h24": 7436,
+        "sells_h24": 6429,
+        "pair_age_hours": 2.1
       }
     },
     {
-      "name": "$QZEC \u2014 Quantum Zcash (solana)",
-      "url": "https://dexscreener.com/solana/7szhlvgriohmfyvajjfpbb2btxdnti1dd6ntmh1mpump",
-      "kind": "meme watch",
-      "cost": "paid/risky",
-      "note": "quantum computers tried to crack me. now they mine green candles \ud83d\udee1",
-      "source": "dexscreener boosts",
-      "banner_img": "https://cdn.dexscreener.com/cms/images/8x7gN0cMkUlu0upl?width=1500&height=500&quality=95&format=auto",
-      "logo_img": "https://cdn.dexscreener.com/cms/images/dAYNKVST1H_akp32?width=800&height=800&quality=95&format=auto",
-      "score": 7,
-      "risk": "EXTREME RISK",
-      "flags": [
-        "liquidity under $5k \u2014 one sell can nuke it",
-        "pair under 24h old",
-        "down -99% in 24h"
-      ],
-      "metrics": {
-        "liquidity_usd": 1350,
-        "volume_h24": 1543383,
-        "price_change_h24": -98.52,
-        "buys_h24": 77775,
-        "sells_h24": 54681,
-        "pair_age_hours": 15.9
-      }
-    },
-    {
-      "name": "$Max \u2014 Pontifex Maximus (solana)",
-      "url": "https://dexscreener.com/solana/dbnpnstqcwkpc4ghu3atte75sptpq1wr87dvjhctpump",
-      "kind": "meme watch",
-      "cost": "paid/risky",
-      "note": "Pontifex Maximus of Pope Leo XIV's",
-      "source": "dexscreener boosts",
-      "banner_img": "https://cdn.dexscreener.com/cms/images/GP1-57PDAoj9qotp?width=1500&height=500&quality=95&format=auto",
-      "logo_img": "https://cdn.dexscreener.com/cms/images/6leFaxFVBwB9lGKP?width=800&height=800&quality=95&format=auto",
-      "score": 7,
-      "risk": "EXTREME RISK",
-      "flags": [
-        "liquidity under $5k \u2014 one sell can nuke it",
-        "pair under 24h old",
-        "down -98% in 24h"
-      ],
-      "metrics": {
-        "liquidity_usd": 1623,
-        "volume_h24": 1927963,
-        "price_change_h24": -98.26,
-        "buys_h24": 80604,
-        "sells_h24": 47785,
-        "pair_age_hours": 16.0
-      }
-    },
-    {
-      "name": "$Wifyear \u2014 Wifyear (solana)",
-      "url": "https://dexscreener.com/solana/6rkmytetkegkb4xqeygvbkviq9x9c4myw46grngppump",
-      "kind": "meme watch",
-      "cost": "paid/risky",
-      "note": "Last year, $WIFYEAR hit a $2.2M market cap.\n\nFirst-ever New Year\u2019s launch. Proven seasonal runner.\n\nGoing LIVE 24/7 for the final 4 days of ",
-      "source": "dexscreener boosts",
-      "banner_img": "https://cdn.dexscreener.com/cms/images/OqIx9JsOcpy-nOrA?width=1500&height=500&quality=95&format=auto",
-      "logo_img": "https://cdn.dexscreener.com/cms/images/iNlVoyDFxeysuDO1?width=800&height=800&quality=95&format=auto",
-      "score": 0,
-      "risk": "EXTREME RISK",
-      "flags": [
-        "liquidity under $5k \u2014 one sell can nuke it",
-        "pair under 24h old",
-        "down -90% in 24h"
-      ],
-      "metrics": {
-        "liquidity_usd": 2349,
-        "volume_h24": 397488,
-        "price_change_h24": -90.17,
-        "buys_h24": 3399,
-        "sells_h24": 3434,
-        "pair_age_hours": 16.7
-      }
-    },
-    {
-      "name": "$1 \u2014 Number One Coin (solana)",
-      "url": "https://dexscreener.com/solana/9cxknlzulmctnuvrpaq1apwieyuac8qsx3h7hgkopump",
+      "name": "$pumployed \u2014 pumployed (solana)",
+      "url": "https://dexscreener.com/solana/7kqznbewpcs3bwbkz75qxmxgagkn6k3mb21t42cypump",
       "kind": "meme watch",
       "cost": "paid/risky",
       "note": "",
       "source": "dexscreener boosts",
-      "banner_img": "https://cdn.dexscreener.com/cms/images/kptYEaaqjo8FksHn?width=1500&height=500&quality=95&format=auto",
-      "logo_img": "https://cdn.dexscreener.com/cms/images/gu5eS1p5ieFoIRfO?width=800&height=800&quality=95&format=auto",
+      "banner_img": "https://cdn.dexscreener.com/cms/images/LUTPv3exCzLYqxr2?width=1500&height=500&quality=95&format=auto",
+      "logo_img": "https://cdn.dexscreener.com/cms/images/ZJ8ADZUHsJGqeNca?width=800&height=800&quality=95&format=auto",
       "score": 0,
       "risk": "EXTREME RISK",
       "flags": [
         "liquidity under $5k \u2014 one sell can nuke it",
         "pair under 24h old",
-        "down -90% in 24h"
+        "down -92% in 24h"
       ],
       "metrics": {
-        "liquidity_usd": 2153,
-        "volume_h24": 79535,
-        "price_change_h24": -90.26,
-        "buys_h24": 2142,
-        "sells_h24": 2230,
-        "pair_age_hours": 10.4
+        "liquidity_usd": 1794,
+        "volume_h24": 213401,
+        "price_change_h24": -92.39,
+        "buys_h24": 5660,
+        "sells_h24": 5428,
+        "pair_age_hours": 7.4
       }
     }
   ]
