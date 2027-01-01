@@ -1,5 +1,5 @@
 {
-  "scanned_at": "2027-01-01 14:22 UTC",
+  "scanned_at": "2027-01-01 15:46 UTC",
   "leads": [
     {
       "name": "Zentra Finance quests",
@@ -69,36 +69,12 @@
       "risk": "WATCH",
       "flags": [],
       "metrics": {
-        "liquidity_usd": 113753,
-        "volume_h24": 95225,
-        "price_change_h24": 15.93,
-        "buys_h24": 22479,
-        "sells_h24": 6049,
-        "pair_age_hours": 591.9
-      }
-    },
-    {
-      "name": "$FART \u2014 self-replicating Fart (solana)",
-      "url": "https://dexscreener.com/solana/ehuk2zbkedsx3l5njdhrrux6lm6ruf2kh2mmd1azcmqe",
-      "kind": "meme watch",
-      "cost": "paid/risky",
-      "note": "One fart. Infinite victims\n\nWe\u2019re farting all over the trenches, airdropping supply into thousands of wallets per hour. Every fart multiplie",
-      "source": "dexscreener boosts",
-      "banner_img": "https://cdn.dexscreener.com/cms/images/9_gB8ujWPIJOfCtE?width=1500&height=500&quality=95&format=auto",
-      "logo_img": "https://cdn.dexscreener.com/cms/images/u2XZ1oCfVSJ719-Q?width=800&height=800&quality=95&format=auto",
-      "score": 22,
-      "risk": "EXTREME RISK",
-      "flags": [
-        "thin liquidity (<$25k)",
-        "pair under 24h old"
-      ],
-      "metrics": {
-        "liquidity_usd": 19481,
-        "volume_h24": 393553,
-        "price_change_h24": 253,
-        "buys_h24": 11092,
-        "sells_h24": 12587,
-        "pair_age_hours": 4.6
+        "liquidity_usd": 110838,
+        "volume_h24": 93830,
+        "price_change_h24": 6.58,
+        "buys_h24": 22576,
+        "sells_h24": 6075,
+        "pair_age_hours": 593.2
       }
     },
     {
@@ -117,47 +93,48 @@
         "pair under 24h old"
       ],
       "metrics": {
-        "liquidity_usd": 10808,
-        "volume_h24": 41935,
-        "price_change_h24": 29.2,
-        "buys_h24": 875,
-        "sells_h24": 1145,
-        "pair_age_hours": 1.6
+        "liquidity_usd": 10045,
+        "volume_h24": 51248,
+        "price_change_h24": 13.69,
+        "buys_h24": 1030,
+        "sells_h24": 1379,
+        "pair_age_hours": 3.0
       }
     },
     {
-      "name": "$2027INU \u2014 2027 Inu (solana)",
-      "url": "https://dexscreener.com/solana/41q2t1w8hvzxn6sdic6iya5xfwqmqehasm9o4fqtpump",
+      "name": "$FART \u2014 self-replicating Fart (solana)",
+      "url": "https://dexscreener.com/solana/ehuk2zbkedsx3l5njdhrrux6lm6ruf2kh2mmd1azcmqe",
       "kind": "meme watch",
       "cost": "paid/risky",
-      "note": "",
+      "note": "One fart. Infinite victims\n\nWe\u2019re farting all over the trenches, airdropping supply into thousands of wallets per hour. Every fart multiplie",
       "source": "dexscreener boosts",
-      "banner_img": "https://cdn.dexscreener.com/cms/images/pP4K7kNA4H5nFhBH?width=1500&height=500&quality=95&format=auto",
-      "logo_img": "https://cdn.dexscreener.com/cms/images/FSYwSwNNw5IqQZgf?width=800&height=800&quality=95&format=auto",
-      "score": 22,
+      "banner_img": "https://cdn.dexscreener.com/cms/images/H_0FRhVvongV2NbC?width=1500&height=500&quality=95&format=auto",
+      "logo_img": "https://cdn.dexscreener.com/cms/images/u2XZ1oCfVSJ719-Q?width=800&height=800&quality=95&format=auto",
+      "score": 17,
       "risk": "EXTREME RISK",
       "flags": [
         "thin liquidity (<$25k)",
-        "pair under 24h old"
+        "pair under 24h old",
+        "already +302% in 24h \u2014 chasing"
       ],
       "metrics": {
-        "liquidity_usd": 6776,
-        "volume_h24": 48433,
-        "price_change_h24": -43.12,
-        "buys_h24": 1011,
-        "sells_h24": 983,
-        "pair_age_hours": 10.7
+        "liquidity_usd": 21017,
+        "volume_h24": 501892,
+        "price_change_h24": 302,
+        "buys_h24": 13930,
+        "sells_h24": 15578,
+        "pair_age_hours": 5.9
       }
     },
     {
-      "name": "$\ud83d\ude42 \u2014 HappyCoinG (solana)",
-      "url": "https://dexscreener.com/solana/42kwtfya2sjmbc96tt3lm3umqtbalyumrrtfzxdnpump",
+      "name": "$LAMOO \u2014 ??? (solana)",
+      "url": "https://dexscreener.com/solana/al1tewnwangmtxlgk1cvj3x9bsp3h54u35mfu1vvlamo",
       "kind": "meme watch",
       "cost": "paid/risky",
-      "note": "Meme coin go up",
+      "note": "An AI software lab that builds three ways to solve one problem. Test on real data, evolve the winner, and ship it.",
       "source": "dexscreener boosts",
-      "banner_img": "https://cdn.dexscreener.com/cms/images/EtcVdEbHx20FmSE5?width=1500&height=500&quality=95&format=auto",
-      "logo_img": "https://cdn.dexscreener.com/cms/images/8JChT219nXAUJ4F4?width=800&height=800&quality=95&format=auto",
+      "banner_img": "https://cdn.dexscreener.com/cms/images/4NosRZjBK-fY-nZx?width=1500&height=500&quality=95&format=auto",
+      "logo_img": "https://cdn.dexscreener.com/cms/images/43K0oGpHHA3sB8-v?width=800&height=800&quality=95&format=auto",
       "score": 15,
       "risk": "EXTREME RISK",
       "flags": [
@@ -165,11 +142,11 @@
       ],
       "metrics": {
         "liquidity_usd": 0,
-        "volume_h24": 17166,
-        "price_change_h24": -40.19,
-        "buys_h24": 277,
-        "sells_h24": 267,
-        "pair_age_hours": 38.6
+        "volume_h24": 35052,
+        "price_change_h24": 215,
+        "buys_h24": 541,
+        "sells_h24": 317,
+        "pair_age_hours": 24.0
       }
     },
     {
@@ -186,15 +163,15 @@
       "flags": [
         "liquidity under $5k \u2014 one sell can nuke it",
         "pair under 24h old",
-        "down -83% in 24h"
+        "down -85% in 24h"
       ],
       "metrics": {
-        "liquidity_usd": 3511,
-        "volume_h24": 621250,
-        "price_change_h24": -82.68,
-        "buys_h24": 16014,
-        "sells_h24": 12703,
-        "pair_age_hours": 9.1
+        "liquidity_usd": 3233,
+        "volume_h24": 621508,
+        "price_change_h24": -84.65,
+        "buys_h24": 16032,
+        "sells_h24": 12732,
+        "pair_age_hours": 10.5
       }
     },
     {
@@ -211,26 +188,50 @@
       "flags": [
         "thin liquidity (<$25k)",
         "pair under 24h old",
-        "already +344% in 24h \u2014 chasing"
+        "already +308% in 24h \u2014 chasing"
       ],
       "metrics": {
-        "liquidity_usd": 22221,
-        "volume_h24": 411972,
-        "price_change_h24": 344,
-        "buys_h24": 9016,
-        "sells_h24": 8626,
-        "pair_age_hours": 7.4
+        "liquidity_usd": 21239,
+        "volume_h24": 454013,
+        "price_change_h24": 308,
+        "buys_h24": 9623,
+        "sells_h24": 9310,
+        "pair_age_hours": 8.8
       }
     },
     {
-      "name": "$GIRL \u2014 First Girl Coin of 2027 (solana)",
-      "url": "https://dexscreener.com/solana/dei4ksyhnlsuhjhf5exx5ecfm4drrcz9uozpskgkpump",
+      "name": "$\ud83d\ude42 \u2014 HappyCoinG (solana)",
+      "url": "https://dexscreener.com/solana/42kwtfya2sjmbc96tt3lm3umqtbalyumrrtfzxdnpump",
       "kind": "meme watch",
       "cost": "paid/risky",
-      "note": "First Girl Coin of 2027",
+      "note": "Meme coin go up",
       "source": "dexscreener boosts",
-      "banner_img": "https://cdn.dexscreener.com/cms/images/aP8IT6NaI2--me6Q?width=1500&height=500&quality=95&format=auto",
-      "logo_img": "https://cdn.dexscreener.com/cms/images/X192mFka6ik217Vw?width=800&height=800&quality=95&format=auto",
+      "banner_img": "https://cdn.dexscreener.com/cms/images/EtcVdEbHx20FmSE5?width=1500&height=500&quality=95&format=auto",
+      "logo_img": "https://cdn.dexscreener.com/cms/images/8JChT219nXAUJ4F4?width=800&height=800&quality=95&format=auto",
+      "score": 5,
+      "risk": "EXTREME RISK",
+      "flags": [
+        "liquidity under $5k \u2014 one sell can nuke it",
+        "down -58% in 24h"
+      ],
+      "metrics": {
+        "liquidity_usd": 0,
+        "volume_h24": 12863,
+        "price_change_h24": -58.35,
+        "buys_h24": 207,
+        "sells_h24": 215,
+        "pair_age_hours": 40.0
+      }
+    },
+    {
+      "name": "$NFT \u2014 NFTPad (solana)",
+      "url": "https://dexscreener.com/solana/ceewnmyvsg4hklqv6jtrfnpcfftk2bjkdek7mt5ctnft",
+      "kind": "meme watch",
+      "cost": "paid/risky",
+      "note": "Type what you want. Get a coin and an NFT collection.",
+      "source": "dexscreener boosts",
+      "banner_img": "https://cdn.dexscreener.com/cms/images/UOOarCICbPma6h89?width=1500&height=500&quality=95&format=auto",
+      "logo_img": "https://cdn.dexscreener.com/cms/images/tFE0mVcXAgdfSmNq?width=800&height=800&quality=95&format=auto",
       "score": 0,
       "risk": "EXTREME RISK",
       "flags": [
@@ -239,12 +240,12 @@
         "down -94% in 24h"
       ],
       "metrics": {
-        "liquidity_usd": 1510,
-        "volume_h24": 70985,
-        "price_change_h24": -94.11,
-        "buys_h24": 1497,
-        "sells_h24": 1630,
-        "pair_age_hours": 11.5
+        "liquidity_usd": 1421,
+        "volume_h24": 12429,
+        "price_change_h24": -94.2,
+        "buys_h24": 327,
+        "sells_h24": 310,
+        "pair_age_hours": 6.5
       }
     }
   ]
